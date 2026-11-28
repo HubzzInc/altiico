@@ -1,8 +1,8 @@
 {
   "schema": "hubzz-avatars-registry-v1",
   "source": "vrm-catalog",
-  "generated_at": "2026-11-28T20:17:36Z",
-  "snapshot_id": "vrmcat-v1-660d8e8c722100c12a8b10f8",
+  "generated_at": "2026-11-28T23:26:38Z",
+  "snapshot_id": "vrmcat-v1-d8bcac1ce3106aabac9f316b",
   "collections": [
     {
       "slug": "allstarz-psx",
@@ -494,7 +494,7 @@
       "contract": "0x9c8ff314c9bc7f6e59a9d9225fb22946427edc03",
       "banner": "https://i2c.seadn.io/ethereum/45bee2f49bf744628270ed7e17da9b99/3abb29c00bf1d0692ccd932e34dc24/ee3abb29c00bf1d0692ccd932e34dc24.png",
       "pfp": "https://i2c.seadn.io/ethereum/45bee2f49bf744628270ed7e17da9b99/578c5892a0e584cef7a9c54b031395/cc578c5892a0e584cef7a9c54b031395.png",
-      "avatar_count": 2052,
+      "avatar_count": 2054,
       "purchase_gated": false,
       "status": "staged",
       "tier": "B"
@@ -540,21 +540,6 @@
       "banner": "https://i2c.seadn.io/ethereum/85bd83c84a5c4e808279ed6e326732be/3a7c262b43857b0c7220255da74da6/7b3a7c262b43857b0c7220255da74da6.jpeg",
       "pfp": "https://i2c.seadn.io/ethereum/85bd83c84a5c4e808279ed6e326732be/ca9dcdc67e3c57038a3fd5d2f0a924/2bca9dcdc67e3c57038a3fd5d2f0a924.png",
       "avatar_count": 9999,
-      "purchase_gated": false,
-      "status": "staged",
-      "tier": "B"
-    },
-    {
-      "slug": "tubby-cats",
-      "name": "Tubby Cats",
-      "description": "20,000-item CC0 collection with verified public community VRM conversions.",
-      "license": "CC0",
-      "chain": "ethereum",
-      "storage_provider": "self-host",
-      "contract": "0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
-      "banner": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/1044/source/textures/unnamed-3.png",
-      "pfp": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/159/source/textures/18595_face.jpg",
-      "avatar_count": 9,
       "purchase_gated": false,
       "status": "staged",
       "tier": "B"
@@ -615,6 +600,21 @@
       "banner": "https://image.mux.com/K5an6j8ssaIMrepy502jaP3dqsp00TGZwrJexbVyZdWRM/thumbnail.jpg?time=0",
       "pfp": "https://i2c.seadn.io/ethereum/f81fe8e9dca64977b1bc3958651b91fb/6712c883134823b1f97f65fa926a3c/5b6712c883134823b1f97f65fa926a3c.png",
       "avatar_count": 9735,
+      "purchase_gated": false,
+      "status": "staged",
+      "tier": "B"
+    },
+    {
+      "slug": "tubby-cats",
+      "name": "tubby cats by tubby  collective",
+      "description": "20,000-item CC0 collection with verified public community VRM conversions.",
+      "license": "CC0",
+      "chain": "ethereum",
+      "storage_provider": "self-host",
+      "contract": "0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
+      "banner": null,
+      "pfp": "https://i2c.seadn.io/collection/tubby-cats-by-tubby-collective/image/cf57c93f4d9c117e97505d02a7cae4/b8cf57c93f4d9c117e97505d02a7cae4.png",
+      "avatar_count": 9,
       "purchase_gated": false,
       "status": "staged",
       "tier": "B"

@@ -1,8 +1,8 @@
 {
   "schema": "https://superyeti.example/schema/avatar-manifest-v1.schema.json",
   "version": "1.0.0",
-  "generated_at": "2026-11-28T20:17:36Z",
-  "snapshot_id": "vrmcat-v1-660d8e8c722100c12a8b10f8",
+  "generated_at": "2026-11-28T23:26:38Z",
+  "snapshot_id": "vrmcat-v1-d8bcac1ce3106aabac9f316b",
   "collections": [
     {
       "id": "eip155:1/erc721:0x6120991c423f3566753d3c6c91a5b50d7d2461b4",
@@ -1295,31 +1295,6 @@
       }
     },
     {
-      "id": "eip155:1/erc721:0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
-      "name": "Tubby Cats",
-      "tier": "B",
-      "identifiers": {
-        "chain": "ethereum",
-        "chain_id": "1",
-        "contract": "0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
-        "opensea_slug": "tubby-cats-by-tubby-collective"
-      },
-      "resolution": {
-        "strategy": "unavailable"
-      },
-      "license": {
-        "use_scope": "everyone",
-        "commercial_scope": "corporation",
-        "credit": "unnecessary",
-        "redistribute_original": true,
-        "modify": true,
-        "redistribute_modified": true,
-        "corporate_use": true,
-        "terminates_on_transfer": false,
-        "hate_speech_termination": true
-      }
-    },
-    {
       "id": "eip155:1/erc721:0xdb55584e5104505a6b38776ee4dcba7dd6bb25fe",
       "name": "VOID - Visitors of Imma Degen",
       "tier": "B",
@@ -1482,6 +1457,31 @@
         "corporate_use": false,
         "terminates_on_transfer": false,
         "hate_speech_termination": false
+      }
+    },
+    {
+      "id": "eip155:1/erc721:0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
+      "name": "tubby cats by tubby  collective",
+      "tier": "B",
+      "identifiers": {
+        "chain": "ethereum",
+        "chain_id": "1",
+        "contract": "0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
+        "opensea_slug": "tubby-cats-by-tubby-collective"
+      },
+      "resolution": {
+        "strategy": "unavailable"
+      },
+      "license": {
+        "use_scope": "everyone",
+        "commercial_scope": "corporation",
+        "credit": "unnecessary",
+        "redistribute_original": true,
+        "modify": true,
+        "redistribute_modified": true,
+        "corporate_use": true,
+        "terminates_on_transfer": false,
+        "hate_speech_termination": true
       }
     }
   ]

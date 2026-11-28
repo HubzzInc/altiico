@@ -1,14 +1,14 @@
 {
   "schema": "etherscan-authority-audit-v1",
-  "generatedAt": "2026-11-26T04:32:11.397548+00:00",
+  "generatedAt": "2026-11-28T23:26:34.042910+00:00",
   "source": "Etherscan API V2",
   "policy": "explorer evidence corroborates chain/contract/token facts but never substitutes for direct tokenURI or VRM binary validation",
   "summary": {
-    "collectionsInspected": 66,
-    "collectionsWithErrors": 66,
+    "collectionsInspected": 67,
+    "collectionsWithErrors": 67,
     "collectionsWithConflicts": 0,
-    "verifiedSourceContracts": 60,
-    "contractsWithTokenUriAbi": 50,
+    "verifiedSourceContracts": 61,
+    "contractsWithTokenUriAbi": 51,
     "preservedCollections": 0
   },
   "collections": [
@@ -18,7 +18,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x62eb144fe92ddc1b10bcade03a0c09f6fbffbffb",
-      "observedAt": "2026-11-26T04:30:12.130197+00:00",
+      "observedAt": "2026-11-28T23:24:33.048879+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -52,7 +52,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xaad35c2dadbe77f97301617d82e661776c891fa9",
-      "observedAt": "2026-11-26T04:30:12.130239+00:00",
+      "observedAt": "2026-11-28T23:24:33.048918+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -86,7 +86,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x6120991c423f3566753d3c6c91a5b50d7d2461b4",
-      "observedAt": "2026-11-26T04:30:12.130263+00:00",
+      "observedAt": "2026-11-28T23:24:33.048948+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -120,7 +120,7 @@
       "chain": "arbitrum",
       "chainId": 42161,
       "contract": "0x1ac7a2fc7f66fa4edf2713a88cd4bad24220c86c",
-      "observedAt": "2026-11-26T04:30:15.506518+00:00",
+      "observedAt": "2026-11-28T23:24:36.390279+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -154,7 +154,7 @@
       "chain": "arbitrum",
       "chainId": 42161,
       "contract": "0xc1fcf330b4b4c773fa7e6835f681e8f798e9ebff",
-      "observedAt": "2026-11-26T04:30:17.298242+00:00",
+      "observedAt": "2026-11-28T23:24:38.193727+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -188,7 +188,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xf3e778f839934fc819cfa1040aabacecba01e049",
-      "observedAt": "2026-11-26T04:30:17.618876+00:00",
+      "observedAt": "2026-11-28T23:24:40.482922+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -222,7 +222,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xb67ff46dfde55ad2fe05881433e5687fd1000312",
-      "observedAt": "2026-11-26T04:30:19.457171+00:00",
+      "observedAt": "2026-11-28T23:24:40.499731+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -256,7 +256,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xcbd19f85965127bba4534bf21bf50008f054e54e",
-      "observedAt": "2026-11-26T04:30:21.250498+00:00",
+      "observedAt": "2026-11-28T23:24:42.244632+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -290,7 +290,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x1d20a51f088492a0f1c57f047a9e30c9ab5c07ea",
-      "observedAt": "2026-11-26T04:30:23.113522+00:00",
+      "observedAt": "2026-11-28T23:24:43.971994+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -324,7 +324,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x49cf6f5d44e70224e2e23fdcdd2c053f30ada28b",
-      "observedAt": "2026-11-26T04:30:24.889499+00:00",
+      "observedAt": "2026-11-28T23:24:45.769436+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -358,7 +358,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x49cf6f5d44e70224e2e23fdcdd2c053f30ada28b",
-      "observedAt": "2026-11-26T04:30:26.692249+00:00",
+      "observedAt": "2026-11-28T23:24:47.572654+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -392,7 +392,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x97597002980134bea46250aa0510c9b90d87a587",
-      "observedAt": "2026-11-26T04:30:28.507208+00:00",
+      "observedAt": "2026-11-28T23:24:49.379560+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -426,7 +426,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
-      "observedAt": "2026-11-26T04:30:30.309953+00:00",
+      "observedAt": "2026-11-28T23:24:51.185541+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -460,7 +460,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xc49a9ab342b6ea66792d4110e9ca0ab36e3a5674",
-      "observedAt": "2026-11-26T04:30:32.070409+00:00",
+      "observedAt": "2026-11-28T23:24:52.992209+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -494,7 +494,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x6b67b34dfded7cf3b32cab94045aa82da2cc4bd9",
-      "observedAt": "2026-11-26T04:30:33.937303+00:00",
+      "observedAt": "2026-11-28T23:24:54.790643+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -528,7 +528,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
-      "observedAt": "2026-11-26T04:30:35.747438+00:00",
+      "observedAt": "2026-11-28T23:24:56.594788+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -562,7 +562,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x892848074ddea461a15f337250da3ce55580ca85",
-      "observedAt": "2026-11-26T04:30:37.541467+00:00",
+      "observedAt": "2026-11-28T23:24:58.396494+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -596,7 +596,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x19d84b2a4b21910339af097a1bddb48682d6f47d",
-      "observedAt": "2026-11-26T04:30:39.335879+00:00",
+      "observedAt": "2026-11-28T23:25:00.205861+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -630,7 +630,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x76250e9269e3df7d5bdc6af42582a1b54bf5d24e",
-      "observedAt": "2026-11-26T04:30:41.105434+00:00",
+      "observedAt": "2026-11-28T23:25:02.004531+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -664,7 +664,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xd47d8672e45a7204057baaa3622a3fa276d651e3",
-      "observedAt": "2026-11-26T04:30:42.967186+00:00",
+      "observedAt": "2026-11-28T23:25:03.818165+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -698,7 +698,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xfa37cfae8458a692511cd7ffcd9ac18a69af4274",
-      "observedAt": "2026-11-26T04:30:44.769227+00:00",
+      "observedAt": "2026-11-28T23:25:05.617410+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -732,7 +732,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xccc441ac31f02cd96c153db6fd5fe0a2f4e6a68d",
-      "observedAt": "2026-11-26T04:30:46.559909+00:00",
+      "observedAt": "2026-11-28T23:25:07.426156+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -766,7 +766,7 @@
       "chain": "ape_chain",
       "chainId": 33139,
       "contract": "0x1bcbd0d45d35bbbe514bec8cb9e48c51835a6d8c",
-      "observedAt": "2026-11-26T04:30:48.368439+00:00",
+      "observedAt": "2026-11-28T23:25:09.219937+00:00",
       "errors": [
         "source: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
         "abi: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
@@ -804,7 +804,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x369156da04b6f313b532f7ae08e661e402b1c2f2",
-      "observedAt": "2026-11-26T04:30:50.165024+00:00",
+      "observedAt": "2026-11-28T23:25:11.028016+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -838,7 +838,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x31d4da52c12542ac3d6aadba5ed26a3a563a86dc",
-      "observedAt": "2026-11-26T04:30:51.995977+00:00",
+      "observedAt": "2026-11-28T23:25:12.833972+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -872,7 +872,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x521f9c7505005cfa19a8e5786a9c3c9c9f5e6f42",
-      "observedAt": "2026-11-26T04:30:53.742072+00:00",
+      "observedAt": "2026-11-28T23:25:14.625278+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -906,7 +906,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xbfd4f75a3c09c26e6ce9e67a257f6fbce9f63088",
-      "observedAt": "2026-11-26T04:30:55.603954+00:00",
+      "observedAt": "2026-11-28T23:25:16.443373+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -940,7 +940,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x14c4471a7f6dcac4f03a81ded6253eaceff15b3d",
-      "observedAt": "2026-11-26T04:30:57.428046+00:00",
+      "observedAt": "2026-11-28T23:25:18.254686+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -974,7 +974,7 @@
       "chain": "shape",
       "chainId": 360,
       "contract": "0xe7ba6df2934c487bb49435394fdd4b80268e2d3c",
-      "observedAt": "2026-11-26T04:30:59.223524+00:00",
+      "observedAt": "2026-11-28T23:25:20.052608+00:00",
       "errors": [
         "source: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
         "abi: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
@@ -1012,7 +1012,7 @@
       "chain": "optimism",
       "chainId": 10,
       "contract": "0x0ad4c869d0019df7460b33ca852610c9cb0a5647",
-      "observedAt": "2026-11-26T04:31:01.006374+00:00",
+      "observedAt": "2026-11-28T23:25:21.862809+00:00",
       "errors": [
         "creation: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
         "token_info: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
@@ -1048,7 +1048,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x86fc6f6c6702cef7d3bae87ef41256715416db71",
-      "observedAt": "2026-11-26T04:31:02.827335+00:00",
+      "observedAt": "2026-11-28T23:25:23.664964+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1082,7 +1082,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xd2f668a8461d6761115daf8aeb3cdf5f40c532c6",
-      "observedAt": "2026-11-26T04:31:04.573341+00:00",
+      "observedAt": "2026-11-28T23:25:25.457221+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1116,7 +1116,7 @@
       "chain": "base",
       "chainId": 8453,
       "contract": "0x324f60ba2d1815ef649dcc73559172305f5dd02c",
-      "observedAt": "2026-11-26T04:31:06.379933+00:00",
+      "observedAt": "2026-11-28T23:25:27.262838+00:00",
       "errors": [
         "creation: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
         "token_info: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
@@ -1152,7 +1152,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x773f02bbb852920099931f332089f3fadfbfa4b6",
-      "observedAt": "2026-11-26T04:31:08.230264+00:00",
+      "observedAt": "2026-11-28T23:25:29.082853+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1186,7 +1186,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x7bd29408f11d2bfc23c34f18275bbf23bb716bc7",
-      "observedAt": "2026-11-26T04:31:10.059009+00:00",
+      "observedAt": "2026-11-28T23:25:30.886533+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1220,7 +1220,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xa467ab9447afa5db0c70325348d810d2058dde18",
-      "observedAt": "2026-11-26T04:31:11.796807+00:00",
+      "observedAt": "2026-11-28T23:25:32.678517+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1254,7 +1254,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x223ef06367b89458df762cfa633fb53f403cb9c9",
-      "observedAt": "2026-11-26T04:31:13.634541+00:00",
+      "observedAt": "2026-11-28T23:25:34.499946+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1288,7 +1288,7 @@
       "chain": "ape_chain",
       "chainId": 33139,
       "contract": "0x53e38a3bb5954cc7830bbc6f2520b61d01d95056",
-      "observedAt": "2026-11-26T04:31:15.470507+00:00",
+      "observedAt": "2026-11-28T23:25:36.310639+00:00",
       "errors": [
         "source: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
         "abi: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
@@ -1326,7 +1326,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x618951345638caa062259cdbed445d4fb661b774",
-      "observedAt": "2026-11-26T04:31:17.259717+00:00",
+      "observedAt": "2026-11-28T23:25:38.099330+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1360,7 +1360,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x23581767a106ae21c074b2276d25e5c3e136a68b",
-      "observedAt": "2026-11-26T04:31:19.063870+00:00",
+      "observedAt": "2026-11-28T23:25:39.904176+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1394,7 +1394,7 @@
       "chain": "polygon",
       "chainId": 137,
       "contract": "0xcdffc2fae679814913305c13edb86fe7967dbeea",
-      "observedAt": "2026-11-26T04:31:20.822237+00:00",
+      "observedAt": "2026-11-28T23:25:41.698163+00:00",
       "errors": [
         "abi: RuntimeError: Etherscan API error: Contract source code not verified",
         "creation: RuntimeError: Etherscan API error: No data found",
@@ -1430,7 +1430,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x776bd31ae5549eac9ed215b5db278229454d5bed",
-      "observedAt": "2026-11-26T04:31:22.676361+00:00",
+      "observedAt": "2026-11-28T23:25:43.521464+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1464,7 +1464,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x92133e21fff525b16d1edcf78be82297d25d1154",
-      "observedAt": "2026-11-26T04:31:24.491942+00:00",
+      "observedAt": "2026-11-28T23:25:45.327803+00:00",
       "errors": [
         "abi: RuntimeError: Etherscan API error: Contract source code not verified",
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
@@ -1499,7 +1499,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x9c8ff314c9bc7f6e59a9d9225fb22946427edc03",
-      "observedAt": "2026-11-26T04:31:26.260052+00:00",
+      "observedAt": "2026-11-28T23:25:47.120238+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1533,7 +1533,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x1459c170e940e52628d9917c85772f7e897e7c0c",
-      "observedAt": "2026-11-26T04:31:28.105088+00:00",
+      "observedAt": "2026-11-28T23:25:48.937247+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1567,7 +1567,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xb5f3dee204ca76e913bb3129ba0312b9f0f31d82",
-      "observedAt": "2026-11-26T04:31:29.909088+00:00",
+      "observedAt": "2026-11-28T23:25:50.739436+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1601,7 +1601,7 @@
       "chain": "ape_chain",
       "chainId": 33139,
       "contract": "0xa7ae1bbfa1ee713acf2a240cd5fff184685f5304",
-      "observedAt": "2026-11-26T04:31:31.745556+00:00",
+      "observedAt": "2026-11-28T23:25:52.544547+00:00",
       "errors": [
         "source: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
         "abi: RuntimeError: Etherscan API error: Missing or unsupported chainid parameter (required for v2 api), please see https://api.etherscan.io/v2/chainlist for the list of supported chainids",
@@ -1639,7 +1639,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x0fc3dd8c37880a297166bed57759974a157f0e74",
-      "observedAt": "2026-11-26T04:31:33.505356+00:00",
+      "observedAt": "2026-11-28T23:25:54.342691+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1673,7 +1673,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x35471f47c3c0bc5fc75025b97a19ecdde00f78f8",
-      "observedAt": "2026-11-26T04:31:35.333378+00:00",
+      "observedAt": "2026-11-28T23:25:56.148202+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1707,7 +1707,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x41eb9dd376c9a3f1c02e5f3f89f22ad6ae970d51",
-      "observedAt": "2026-11-26T04:31:37.078324+00:00",
+      "observedAt": "2026-11-28T23:25:57.941963+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1741,7 +1741,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x495f947276749ce646f68ac8c248420045cb7b5e",
-      "observedAt": "2026-11-26T04:31:38.944434+00:00",
+      "observedAt": "2026-11-28T23:25:59.763914+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1775,7 +1775,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x0e58adde284e95fa591cd3904452b12356570251",
-      "observedAt": "2026-11-26T04:31:40.742744+00:00",
+      "observedAt": "2026-11-28T23:26:01.566568+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1809,7 +1809,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x50e712b3a260d7639179e8277836253461418f23",
-      "observedAt": "2026-11-26T04:31:42.576088+00:00",
+      "observedAt": "2026-11-28T23:26:03.380901+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1843,7 +1843,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xaaf03a65cbd8f01b512cd8d530a675b3963de255",
-      "observedAt": "2026-11-26T04:31:44.307347+00:00",
+      "observedAt": "2026-11-28T23:26:05.164610+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1877,7 +1877,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x414c5e3716bcec4b2373108b187914215695627a",
-      "observedAt": "2026-11-26T04:31:46.164427+00:00",
+      "observedAt": "2026-11-28T23:26:06.979250+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1911,7 +1911,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x5ca8dd7f8e1ee6d0c27a7be6d9f33ef403fbcdd8",
-      "observedAt": "2026-11-26T04:31:47.977320+00:00",
+      "observedAt": "2026-11-28T23:26:08.783855+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1945,7 +1945,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xdb55584e5104505a6b38776ee4dcba7dd6bb25fe",
-      "observedAt": "2026-11-26T04:31:49.759677+00:00",
+      "observedAt": "2026-11-28T23:26:10.586730+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -1979,7 +1979,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xdb55584e5104505a6b38776ee4dcba7dd6bb25fe",
-      "observedAt": "2026-11-26T04:31:51.588037+00:00",
+      "observedAt": "2026-11-28T23:26:12.392063+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2013,7 +2013,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x3137e02341a4acbf01a02cfb60ccc194c3452756",
-      "observedAt": "2026-11-26T04:31:53.386163+00:00",
+      "observedAt": "2026-11-28T23:26:14.197394+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2047,7 +2047,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0xea377cfd0ceab570569d8d37a910071d9e9eb1d4",
-      "observedAt": "2026-11-26T04:31:55.207826+00:00",
+      "observedAt": "2026-11-28T23:26:16.001323+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2081,7 +2081,7 @@
       "chain": "base",
       "chainId": 8453,
       "contract": "0x631086734a5415f324f4ca350560b56e86c29fdf",
-      "observedAt": "2026-11-26T04:31:56.950806+00:00",
+      "observedAt": "2026-11-28T23:26:17.795685+00:00",
       "errors": [
         "creation: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
         "token_info: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
@@ -2117,7 +2117,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x134460d32fc66a6d84487c20dcd9fdcf92316017",
-      "observedAt": "2026-11-26T04:31:58.795389+00:00",
+      "observedAt": "2026-11-28T23:26:19.614825+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2151,7 +2151,7 @@
       "chain": "polygon",
       "chainId": 137,
       "contract": "0x831079839bd0e6bf8e37e8cdfb5479fc1b2ef483",
-      "observedAt": "2026-11-26T04:32:00.611034+00:00",
+      "observedAt": "2026-11-28T23:26:21.415293+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2185,7 +2185,7 @@
       "chain": "arbitrum",
       "chainId": 42161,
       "contract": "0x35373efc2fd7d852729cae869cc32acc979100bd",
-      "observedAt": "2026-11-26T04:32:02.366007+00:00",
+      "observedAt": "2026-11-28T23:26:23.205296+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2219,7 +2219,7 @@
       "chain": "ethereum",
       "chainId": 1,
       "contract": "0x77372a4cc66063575b05b44481f059be356964a4",
-      "observedAt": "2026-11-26T04:32:04.232876+00:00",
+      "observedAt": "2026-11-28T23:26:25.027847+00:00",
       "errors": [
         "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
       ],
@@ -2253,7 +2253,7 @@
       "chain": "base",
       "chainId": 8453,
       "contract": "0x1142c6fc1fa893b508d5ac3a2d715a61104722e0",
-      "observedAt": "2026-11-26T04:32:06.018332+00:00",
+      "observedAt": "2026-11-28T23:26:26.874102+00:00",
       "errors": [
         "creation: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
         "token_info: RuntimeError: Etherscan API error: Free API access is not supported for this chain. Please upgrade your api plan for full chain coverage. https://etherscan.io/apis",
@@ -2280,6 +2280,40 @@
         "creationTimestamp": null,
         "tokenInfo": null,
         "eventLogsSampled": 0
+      },
+      "conflicts": []
+    },
+    {
+      "catalogId": "tubby-cats",
+      "name": "tubby cats by tubby  collective",
+      "chain": "ethereum",
+      "chainId": 1,
+      "contract": "0xca7ca7bcc765f77339be2d648ba53ce9c8a262bd",
+      "observedAt": "2026-11-28T23:26:28.802697+00:00",
+      "errors": [
+        "token_info: RuntimeError: Etherscan API error: Sorry, it looks like you are trying to access an API Pro endpoint. Contact us to upgrade to API Pro."
+      ],
+      "contractEvidence": {
+        "verifiedSource": true,
+        "sourceSha256": "2c6e439671146c4d4eee184144f7736caf35391a295c97cc8c70796a8272349f",
+        "contractName": "Tubbies",
+        "compilerVersion": "v0.8.4+commit.c7e474f2",
+        "licenseType": "",
+        "proxy": "0",
+        "implementation": null,
+        "similarMatch": null,
+        "abiSignals": {
+          "tokenURI": true,
+          "uri": false,
+          "ownerOf": true,
+          "balanceOf": true
+        },
+        "creator": "0xca9b80d1c17cd7551882de80f34e2e58ace2264d",
+        "creationTxHash": "0x96453548e43d32923a88b8c08d4db0336d66728add2e330afb142a427cf4b274",
+        "creationBlock": "14250576",
+        "creationTimestamp": "1645461953",
+        "tokenInfo": null,
+        "eventLogsSampled": 25
       },
       "conflicts": []
     }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-26T04:30:11.881925+00:00",
+  "generatedAt": "2026-11-28T23:24:32.780417+00:00",
   "moralis": {
     "freshCrossReference": false,
     "freshModelDiscovery": false,
     "crossReferenceMode": "current-committed",
     "modelDiscoveryMode": "current-committed",
     "attemptSummary": {
-      "collectionsInspected": 62,
-      "collectionsWithErrors": 62,
+      "collectionsInspected": 63,
+      "collectionsWithErrors": 63,
       "collectionsWithConflicts": 0,
-      "fieldComparisons": 372,
+      "fieldComparisons": 378,
       "fieldConflicts": 0,
       "agreementByField": {
         "banner_image_url": {
@@ -45,18 +45,18 @@
       }
     },
     "modelAttemptSummary": {
-      "collectionsInspected": 63,
-      "contractsInspected": 68,
-      "collectionsWithErrors": 63,
+      "collectionsInspected": 64,
+      "contractsInspected": 69,
+      "collectionsWithErrors": 64,
       "nftsWithSignals": 0,
       "modelCandidates": 0,
       "unsupportedMediaNfts": 0
     }
   },
   "etherscan": {
-    "freshCorroborated": 61,
-    "selectedCorroborated": 61,
-    "collectionsWithErrors": 66,
+    "freshCorroborated": 62,
+    "selectedCorroborated": 62,
+    "collectionsWithErrors": 67,
     "allCollectionsHaveErrors": true,
     "rateLimitedCollections": 0,
     "preservedCollections": 0,
@@ -64,14 +64,14 @@
   },
   "bitquery": {
     "freshObservations": 0,
-    "freshErrors": 62,
-    "freshInspected": 62,
+    "freshErrors": 63,
+    "freshInspected": 63,
     "selectedObservations": 21,
     "mode": "previous_last_good",
     "attemptSummary": {
-      "collectionsInspected": 62,
+      "collectionsInspected": 63,
       "collectionsObservedOnchain": 0,
-      "collectionsWithErrors": 62,
+      "collectionsWithErrors": 63,
       "tokensSampled": 0,
       "transferUris": 0,
       "modelSignalTokens": 0

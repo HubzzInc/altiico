@@ -1,6 +1,6 @@
 {
   "schema": "authoritative-catalog-consensus-v2",
-  "generatedAt": "2026-11-26T04:32:15.633527+00:00",
+  "generatedAt": "2026-11-28T23:26:38.380477+00:00",
   "policy": {
     "identity": "chain+contract are anchored by direct discovery/on-chain evidence; Etherscan contract/deployment evidence and Bitquery transfer history corroborate identity; OpenSea/Moralis indexes never silently override it",
     "mutableFields": "preserve per-source timestamps and conflicts",
@@ -343,7 +343,7 @@
       "observedAt": "2026-08-26T09:06:19.560656+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:12.130197+00:00",
+        "observedAt": "2026-11-28T23:24:33.048879+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ADW",
@@ -812,7 +812,7 @@
       "observedAt": "2026-08-26T09:06:19.560715+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:12.130239+00:00",
+        "observedAt": "2026-11-28T23:24:33.048918+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Akutar",
@@ -1250,7 +1250,7 @@
       "observedAt": "2026-08-26T09:06:19.560759+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:12.130263+00:00",
+        "observedAt": "2026-11-28T23:24:33.048948+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AllstarzPSX",
@@ -1443,7 +1443,7 @@
       "observedAt": "2026-08-26T09:06:20.883339+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:15.506518+00:00",
+        "observedAt": "2026-11-28T23:24:36.390279+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ArbiDudesGenOne",
@@ -1601,7 +1601,7 @@
       "observedAt": "2026-08-26T09:06:21.099873+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:17.298242+00:00",
+        "observedAt": "2026-11-28T23:24:38.193727+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Arbibots",
@@ -2543,7 +2543,7 @@
       "observedAt": "2026-08-26T09:06:21.456182+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:17.618876+00:00",
+        "observedAt": "2026-11-28T23:24:40.482922+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AvastarTeleporter",
@@ -2699,7 +2699,7 @@
       "observedAt": "2026-08-26T09:06:22.364356+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:19.457171+00:00",
+        "observedAt": "2026-11-28T23:24:40.499731+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ERC721DropProxy",
@@ -2879,7 +2879,7 @@
       "observedAt": "2026-08-26T09:06:22.687421+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:21.250498+00:00",
+        "observedAt": "2026-11-28T23:24:42.244632+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "DiamondCollection",
@@ -3425,7 +3425,7 @@
       "observedAt": "2026-08-26T09:06:22.877559+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:23.113522+00:00",
+        "observedAt": "2026-11-28T23:24:43.971994+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Loomlocknft",
@@ -3830,7 +3830,7 @@
       "observedAt": "2026-08-26T09:06:23.284590+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:24.889499+00:00",
+        "observedAt": "2026-11-28T23:24:45.769436+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "CloneX",
@@ -4319,7 +4319,7 @@
       "observedAt": "2026-08-26T09:06:23.728945+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:26.692249+00:00",
+        "observedAt": "2026-11-28T23:24:47.572654+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "CloneX",
@@ -4907,7 +4907,7 @@
       "observedAt": "2026-08-26T09:06:23.998545+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:28.507208+00:00",
+        "observedAt": "2026-11-28T23:24:49.379560+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ChainRunners",
@@ -5024,7 +5024,7 @@
       "observedAt": "2026-08-26T09:06:24.763873+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:30.309953+00:00",
+        "observedAt": "2026-11-28T23:24:51.185541+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AssetContractShared",
@@ -5484,7 +5484,7 @@
       "observedAt": "2026-08-26T09:06:24.919866+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:32.070409+00:00",
+        "observedAt": "2026-11-28T23:24:52.992209+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ChibiApes",
@@ -5799,7 +5799,7 @@
       "observedAt": "2026-08-26T09:06:25.197254+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:33.937303+00:00",
+        "observedAt": "2026-11-28T23:24:54.790643+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Archetype",
@@ -5903,7 +5903,7 @@
       "observedAt": "2026-08-26T09:06:26.430114+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:35.747438+00:00",
+        "observedAt": "2026-11-28T23:24:56.594788+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AssetContractShared",
@@ -6436,7 +6436,7 @@
       "observedAt": "2026-08-26T09:06:27.052138+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:37.541467+00:00",
+        "observedAt": "2026-11-28T23:24:58.396494+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "CyberBrokers",
@@ -6841,7 +6841,7 @@
       "observedAt": "2026-08-26T09:06:27.504489+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:39.335879+00:00",
+        "observedAt": "2026-11-28T23:25:00.205861+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "DASKa",
@@ -7193,7 +7193,7 @@
       "observedAt": "2026-08-26T09:06:27.691708+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:41.105434+00:00",
+        "observedAt": "2026-11-28T23:25:02.004531+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "FairxyzBeaconProxy",
@@ -7653,7 +7653,7 @@
       "observedAt": "2026-08-26T09:06:28.117861+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:42.967186+00:00",
+        "observedAt": "2026-11-28T23:25:03.818165+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "DickButtVerse",
@@ -8032,7 +8032,7 @@
       "observedAt": "2026-08-26T09:06:28.562456+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:44.769227+00:00",
+        "observedAt": "2026-11-28T23:25:05.617410+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ERC1967Proxy",
@@ -8679,7 +8679,7 @@
       "observedAt": "2026-08-26T09:06:28.988826+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:46.559909+00:00",
+        "observedAt": "2026-11-28T23:25:07.426156+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "FLUF",
@@ -9161,7 +9161,7 @@
       "observedAt": "2026-08-26T09:06:29.234130+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:50.165024+00:00",
+        "observedAt": "2026-11-28T23:25:11.028016+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "GenF",
@@ -9343,7 +9343,7 @@
       "observedAt": "2026-08-26T09:06:29.606118+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:51.995977+00:00",
+        "observedAt": "2026-11-28T23:25:12.833972+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "FlyFrogs",
@@ -9836,7 +9836,7 @@
       "observedAt": "2026-08-26T09:06:29.956376+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:53.742072+00:00",
+        "observedAt": "2026-11-28T23:25:14.625278+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ForgottenRunesWizardsCult",
@@ -9994,7 +9994,7 @@
       "observedAt": "2026-08-26T09:06:30.389662+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:55.603954+00:00",
+        "observedAt": "2026-11-28T23:25:16.443373+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Archetype",
@@ -10707,7 +10707,7 @@
       "observedAt": "2026-08-26T09:06:30.909668+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:30:57.428046+00:00",
+        "observedAt": "2026-11-28T23:25:18.254686+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "FyatLux",
@@ -10867,7 +10867,7 @@
         "floor: RuntimeError: Moralis API error 400: {\"message\":\"Chain is not supported\"}"
       ],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:01.006374+00:00",
+        "observedAt": "2026-11-28T23:25:21.862809+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "HalloweenRising",
@@ -11417,7 +11417,7 @@
       "observedAt": "2026-08-26T09:06:31.735571+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:02.827335+00:00",
+        "observedAt": "2026-11-28T23:25:23.664964+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "JaduAVA",
@@ -11899,7 +11899,7 @@
       "observedAt": "2026-08-26T09:06:32.150796+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:04.573341+00:00",
+        "observedAt": "2026-11-28T23:25:25.457221+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Karafuru",
@@ -12057,7 +12057,7 @@
       "observedAt": "2026-08-26T09:06:33.789773+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:06.379933+00:00",
+        "observedAt": "2026-11-28T23:25:27.262838+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "VFTokenCAirdrop",
@@ -12264,7 +12264,7 @@
       "observedAt": "2026-08-26T09:06:34.718485+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:08.230264+00:00",
+        "observedAt": "2026-11-28T23:25:29.082853+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "MonaAvatars",
@@ -12845,7 +12845,7 @@
       "observedAt": "2026-08-26T09:06:36.015242+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:10.059009+00:00",
+        "observedAt": "2026-11-28T23:25:30.886533+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Meebits",
@@ -13204,7 +13204,7 @@
       "observedAt": "2026-08-26T09:06:36.405264+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:11.796807+00:00",
+        "observedAt": "2026-11-28T23:25:32.678517+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "metaaniGEN",
@@ -14346,7 +14346,7 @@
       "observedAt": "2026-08-26T09:06:37.054880+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:13.634541+00:00",
+        "observedAt": "2026-11-28T23:25:34.499946+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "TransparentUpgradeableProxy",
@@ -14588,7 +14588,7 @@
       "observedAt": "2026-08-26T09:06:37.583681+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:17.259717+00:00",
+        "observedAt": "2026-11-28T23:25:38.099330+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ERC721NESDrop",
@@ -14969,7 +14969,7 @@
       "observedAt": "2026-08-26T09:06:38.181675+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:19.063870+00:00",
+        "observedAt": "2026-11-28T23:25:39.904176+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Moonbirds",
@@ -15078,7 +15078,7 @@
         "floor: RuntimeError: Moralis API error 400: {\"message\":\"Chain is not supported\"}"
       ],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:20.822237+00:00",
+        "observedAt": "2026-11-28T23:25:41.698163+00:00",
         "contractCorroborated": false,
         "verifiedSource": false,
         "contractName": "",
@@ -15296,7 +15296,7 @@
       "observedAt": "2026-08-26T09:06:40.044453+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:22.676361+00:00",
+        "observedAt": "2026-11-28T23:25:43.521464+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "NG86VRM",
@@ -15776,7 +15776,7 @@
       "observedAt": "2026-08-26T09:06:40.706965+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:24.491942+00:00",
+        "observedAt": "2026-11-28T23:25:45.327803+00:00",
         "contractCorroborated": true,
         "verifiedSource": false,
         "contractName": "",
@@ -15957,7 +15957,7 @@
       "observedAt": "2026-08-26T09:06:41.243927+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:26.260052+00:00",
+        "observedAt": "2026-11-28T23:25:47.120238+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "NounsToken",
@@ -16210,7 +16210,7 @@
       "observedAt": "2026-08-26T09:06:41.883899+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:28.105088+00:00",
+        "observedAt": "2026-11-28T23:25:48.937247+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ERC721DropProxy",
@@ -17097,7 +17097,7 @@
       "observedAt": "2026-08-26T09:06:42.359791+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:29.909088+00:00",
+        "observedAt": "2026-11-28T23:25:50.739436+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Omnimorphs",
@@ -17465,7 +17465,7 @@
       "observedAt": "2026-08-26T09:06:42.837165+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:33.505356+00:00",
+        "observedAt": "2026-11-28T23:25:54.342691+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ParallelAvatars",
@@ -18185,7 +18185,7 @@
       "observedAt": "2026-08-26T09:06:43.307560+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:35.333378+00:00",
+        "observedAt": "2026-11-28T23:25:56.148202+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "PartyBears",
@@ -18489,7 +18489,7 @@
       "observedAt": "2026-08-26T09:06:43.624058+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:37.078324+00:00",
+        "observedAt": "2026-11-28T23:25:57.941963+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Phetta",
@@ -18595,7 +18595,7 @@
       "observedAt": "2026-08-26T09:06:44.129528+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:38.944434+00:00",
+        "observedAt": "2026-11-28T23:25:59.763914+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AssetContractShared",
@@ -19766,7 +19766,7 @@
       "observedAt": "2026-08-26T09:06:44.946285+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:40.742744+00:00",
+        "observedAt": "2026-11-28T23:26:01.566568+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "OptimizedTransparentUpgradeableProxy",
@@ -20292,7 +20292,7 @@
       "observedAt": "2026-08-26T09:06:45.578919+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:42.576088+00:00",
+        "observedAt": "2026-11-28T23:26:03.380901+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "TheModZ",
@@ -20953,7 +20953,7 @@
       "observedAt": "2026-08-26T09:06:46.083749+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:44.307347+00:00",
+        "observedAt": "2026-11-28T23:26:05.164610+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Seeker",
@@ -21358,7 +21358,7 @@
       "observedAt": "2026-08-26T09:06:46.599817+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:46.164427+00:00",
+        "observedAt": "2026-11-28T23:26:06.979250+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "WynLambo",
@@ -21777,7 +21777,7 @@
       "observedAt": "2026-08-26T09:06:46.972911+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:47.977320+00:00",
+        "observedAt": "2026-11-28T23:26:08.783855+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ToxicSkullsClubProxy",
@@ -22213,7 +22213,7 @@
       "observedAt": "2026-08-26T09:06:47.434817+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:49.759677+00:00",
+        "observedAt": "2026-11-28T23:26:10.586730+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ContractNFT",
@@ -22686,7 +22686,7 @@
       "observedAt": "2026-08-26T09:06:47.800267+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:51.588037+00:00",
+        "observedAt": "2026-11-28T23:26:12.392063+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ContractNFT",
@@ -23038,7 +23038,7 @@
       "observedAt": "2026-08-26T09:06:48.098608+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:53.386163+00:00",
+        "observedAt": "2026-11-28T23:26:14.197394+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ImmaDegenVoyagerReveal",
@@ -23696,7 +23696,7 @@
       "observedAt": "2026-08-26T09:06:48.493236+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:55.207826+00:00",
+        "observedAt": "2026-11-28T23:26:16.001323+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Voltz",
@@ -24242,7 +24242,7 @@
       "observedAt": "2026-08-26T09:06:48.724185+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:56.950806+00:00",
+        "observedAt": "2026-11-28T23:26:17.795685+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Vaifus",
@@ -24770,7 +24770,7 @@
       "observedAt": "2026-08-26T09:06:49.020980+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:31:58.795389+00:00",
+        "observedAt": "2026-11-28T23:26:19.614825+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Woodie",
@@ -24953,7 +24953,7 @@
         "floor: RuntimeError: Moralis API error 400: {\"message\":\"Chain is not supported\"}"
       ],
       "etherscan": {
-        "observedAt": "2026-11-26T04:32:00.611034+00:00",
+        "observedAt": "2026-11-28T23:26:21.415293+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "XmasChibis",
@@ -25109,7 +25109,7 @@
       "observedAt": "2026-08-26T09:06:50.256555+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:32:02.366007+00:00",
+        "observedAt": "2026-11-28T23:26:23.205296+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "ERC721SeaDrop",
@@ -25666,7 +25666,7 @@
       "observedAt": "2026-08-26T09:06:50.329673+00:00",
       "errors": [],
       "etherscan": {
-        "observedAt": "2026-11-26T04:32:04.232876+00:00",
+        "observedAt": "2026-11-28T23:26:25.027847+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "AKCB",
@@ -25869,7 +25869,7 @@
         "metadata: RuntimeError: Moralis API error 404: {\"message\":\"No metadata found! Try again later\"}"
       ],
       "etherscan": {
-        "observedAt": "2026-11-26T04:32:06.018332+00:00",
+        "observedAt": "2026-11-28T23:26:26.874102+00:00",
         "contractCorroborated": true,
         "verifiedSource": true,
         "contractName": "Token",

@@ -1,7 +1,7 @@
 # Hubzz pre-alpha staging bundle
 
-Generated at: `2026-11-28T20:17:36Z`
-Snapshot: `vrmcat-v1-660d8e8c722100c12a8b10f8`
+Generated at: `2026-11-28T23:26:38Z`
+Snapshot: `vrmcat-v1-d8bcac1ce3106aabac9f316b`
 
 ## Summary
 
@@ -23,7 +23,7 @@ Snapshot: `vrmcat-v1-660d8e8c722100c12a8b10f8`
 | `dickbuttverse` | bulk_ready | 2 | 2 | ethereum | gated | none |
 | `meebits` | bulk_ready | 3 | 3 | ethereum | review | license_requires_review |
 | `neonglitch86-collection-polygon-side` | bulk_ready | 1 | 1 | polygon | review | license_requires_review, banner_uses_pfp_fallback |
-| `tubby-cats` | bulk_ready | 9 | 9 | ethereum | open | none |
+| `tubby-cats` | bulk_ready | 9 | 9 | ethereum | open | banner_uses_pfp_fallback |
 | `forgottenruneswizardscult` | preview_ready | 1 | 1 | ethereum | review | sample_only, license_requires_review |
 | `frutiger-anons` | preview_ready | 1 | 1 | ethereum | gated | sample_only |
 | `metaanigen` | preview_ready | 1 | 1 | ethereum | gated | sample_only |
