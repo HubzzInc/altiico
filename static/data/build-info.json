@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-26T19:15:59Z",
+  "generated_at": "2026-11-28T20:17:36Z",
   "schema_version": 1,
-  "snapshot_id": "vrmcat-v1-96bd9d97efb893cb0ce86c2b",
+  "snapshot_id": "vrmcat-v1-660d8e8c722100c12a8b10f8",
   "files": {
-    "collections": "collections.4a54a3d8e91e.json"
+    "collections": "collections.c3f1f7bfe45e.json"
   },
   "market_data_as_of": "2026-11-26T04:29:56.812530+00:00"
 }
