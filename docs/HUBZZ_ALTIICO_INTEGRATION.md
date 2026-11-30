@@ -1,7 +1,7 @@
 # Hubzz and Altiico Integration Architecture
 
-> Status: updated for `HubzzInc/pre-alpha-decomp` downstream consumers (`#32`, `#33`, `#34`, and `russfranky/altiico#43`).
-> This repository (`russfranky/altiico`, formerly `russfranky/vrm-catalog`) publishes the read-only VRM Catalog (`https://www.altii.co/`) and produces versioned staging bundles for Hubzz backend ingestion. Superseded references to `russfranky/hubzz-altiico` and browser-side catalog merging are retired.
+> Status: updated for `HubzzInc/pre-alpha-decomp` downstream consumers (`#32`, `#33`, `#34`, and `HubzzInc/altiico#43`).
+> This repository (`HubzzInc/altiico`, formerly `russfranky/altiico` and `russfranky/vrm-catalog`) publishes the read-only VRM Catalog (`https://www.altii.co/`) and produces versioned staging bundles for Hubzz backend ingestion. Superseded references to `russfranky/hubzz-altiico` and browser-side catalog merging are retired.
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## 2. Responsibilities & Clean Separation
 
-### Producer: `russfranky/altiico` (`www.altii.co`)
+### Producer: `HubzzInc/altiico` (`www.altii.co`)
 - Discovers avatar/NFT collections from OpenSea, Moralis, Etherscan, Bitquery, RPC/indexer surfaces, project metadata, and direct asset URLs.
 - Preserves conflicting observations instead of silently overwriting them.
 - Validates actual GLB 2.0 binaries (`VRM` or `VRMC_vrm` extensions required for VRM claims; explicit rigging evidence for FBX).

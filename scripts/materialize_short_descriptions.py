@@ -20,6 +20,8 @@ DEFAULT_DB = ROOT / "data" / "vrm_index.db"
 def short_description(value: object, max_chars: int = 180) -> str:
     import re
 
+    if max_chars < 1:
+        return ""
     text = re.sub(r"\s+", " ", str(value or "")).strip()
     text = re.sub(r"^[#>*\-\s]+", "", text).strip()
     if not text:
