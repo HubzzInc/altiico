@@ -16,4 +16,4 @@ eth-abi==5.2.0
 
 # Test and development
 pytest==9.2.0
-pytest-asyncio==1.4.0
+pytest-asyncio==1.5.0
