@@ -23,7 +23,7 @@ jobs:
       OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
 
