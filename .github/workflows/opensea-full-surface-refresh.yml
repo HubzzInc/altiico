@@ -74,7 +74,7 @@ jobs:
           node tests/catalog-performance.mjs
           node tests/catalog-ux.mjs
           sqlite3 data/vrm_index.db 'PRAGMA foreign_keys=ON; PRAGMA integrity_check; PRAGMA foreign_key_check;'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: opensea-full-surface-report
           path: data/opensea_surface_report.json

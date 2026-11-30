@@ -57,7 +57,7 @@ jobs:
           print(json.dumps(consensus['reviewQueue'][:20], indent=2))
           if report['summary']['collectionsInspected'] < 1:
               raise SystemExit('No collections were cross-referenced')
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: source-cross-reference-report
           path: |
