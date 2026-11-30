@@ -1,8 +1,8 @@
 {
   "schema": "hubzz-prealpha-staging-v1",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:26:38Z",
-  "snapshotId": "vrmcat-v1-d8bcac1ce3106aabac9f316b",
+  "generatedAt": "2026-11-30T05:26:58Z",
+  "snapshotId": "vrmcat-v1-1515452ec2d19cc1c6e1d094",
   "source": {
     "repository": "russfranky/vrm-catalog",
     "database": "data/vrm_index.db"
@@ -74,7 +74,7 @@
         "url": "https://i2c.seadn.io/ethereum/2d0cdced8a604a7894157cd654fd270e/58f78e61b7e2d8d0885d45a5d55b2d/5258f78e61b7e2d8d0885d45a5d55b2d.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "license_requires_review"
@@ -133,7 +133,7 @@
         "url": "https://i2c.seadn.io/ethereum/bc80446794d9428a9a8eb800b2e8ef8e/103cf6838291bc65ea81e7d60f5fb5/30103cf6838291bc65ea81e7d60f5fb5.jpeg",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": []
     },
@@ -190,7 +190,7 @@
         "url": "https://i2c.seadn.io/ethereum/459eb6282f154387a283abe3e566d302/0572ce57413f3171f554e37c1940f7/610572ce57413f3171f554e37c1940f7.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "license_requires_review"
@@ -249,7 +249,7 @@
         "url": "https://i2c.seadn.io/ethereum/6722cfc96770485f8272155b5d028207/b782ac2acc219e2542714c7ca169ea/47b782ac2acc219e2542714c7ca169ea.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": []
     },
@@ -306,7 +306,7 @@
         "url": "https://i2c.seadn.io/ethereum/333a4a1b74694e5b8b12d9a6983ec00d/eed39f76506b4baf71005d7127d0df/cbeed39f76506b4baf71005d7127d0df.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "license_requires_review"
@@ -365,7 +365,7 @@
         "url": "https://i2c.seadn.io/shape/0xcdffc2fae679814913305c13edb86fe7967dbeea/bcec67ec73342ff727f87bcb08bb4d/2fbcec67ec73342ff727f87bcb08bb4d.gif",
         "source": "pfp_fallback",
         "fallback": true,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "license_requires_review",
@@ -425,7 +425,7 @@
         "url": "https://i2c.seadn.io/collection/tubby-cats-by-tubby-collective/image/cf57c93f4d9c117e97505d02a7cae4/b8cf57c93f4d9c117e97505d02a7cae4.png",
         "source": "pfp_fallback",
         "fallback": true,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "banner_uses_pfp_fallback"
@@ -484,7 +484,7 @@
         "url": "https://i2c.seadn.io/ethereum/5c1e776de37f42508da92ed914f65016/3a1695a7f59eb5765b7ca0081c7f7c/9a3a1695a7f59eb5765b7ca0081c7f7c.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "sample_only",
@@ -544,7 +544,7 @@
         "url": "https://i2c.seadn.io/ethereum/c8e1fdd39a5749b6949d85619a8a8bab/572aabedff827fb6a391e9b86b6b54/34572aabedff827fb6a391e9b86b6b54.gif",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "sample_only"
@@ -603,7 +603,7 @@
         "url": "https://i2c.seadn.io/ethereum/299a4d5b8f3547559afa14673e46cd2c/f9ba6b040d52b6a6a53a1b79c27694/56f9ba6b040d52b6a6a53a1b79c27694.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "sample_only"
@@ -662,7 +662,7 @@
         "url": "https://image.mux.com/t8FE49Q1NCYDLeVTw6GO4fH5UaPz01ZyKO01gmelY8I01s/thumbnail.jpg?time=0",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "sample_only",
@@ -722,7 +722,7 @@
         "url": "https://i2c.seadn.io/ethereum/4cb97b5f3c244500be1a8fb2064dc675/be6917c67bb8b2a1fd2ca521bac5af/dbbe6917c67bb8b2a1fd2ca521bac5af.png",
         "source": "collection_banner",
         "fallback": false,
-        "observedAt": "2026-11-28T23:26:38Z"
+        "observedAt": "2026-11-30T05:26:58Z"
       },
       "warnings": [
         "sample_only",
