@@ -84,7 +84,7 @@ jobs:
             --workers 4 \
             --timeout 20
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: openpage-catalog-feed
