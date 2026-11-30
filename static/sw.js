@@ -16,7 +16,7 @@
 // old caches.
 
 // Stamped by scripts/build_catalog.py on every build. Never edit by hand.
-const CACHE_VERSION = '2a27b0d5cfd4';
+const CACHE_VERSION = '9cfb4185dfd5';
 const CACHE_NAME = `altiico-${CACHE_VERSION}`;
 const APP_SHELL = [
   './',
