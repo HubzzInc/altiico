@@ -40,7 +40,7 @@ Three tiers:
 
 | OpenSea slug | Collection | Contract | Metadata param | Sample VRM URL |
 | --- | --- | --- | --- | --- |
-| cyberbrokers | CyberBrokers (Genesis Mechs) | 0xb286ac8eff9f44e2c377c6770cad5fc78bff9ed6 | `vrm_url` | m.cyberbrokers.com/eth/mech/1/files/mech_1k.0.vrm |
+| cyberbrokers-genesis-mechs | CyberBrokers Genesis Mechs | 0xb286ac8eff9f44e2c377c6770cad5fc78bff9ed6 | `vrm_url` | m.cyberbrokers.com/eth/mech/1/files/mech_1k.0.vrm |
 | boomboxheads-v2 | Boomboxheads V2 | 0xb67ff46dfde55ad2fe05881433e5687fd1000312 | `vrm_url` | ipfs://bafybeibe4axqsukdfeuy4fnrtti4dko7ph3fopl6xkr3tsdyp3zhhl5eyu/{id}.vrm |
 | vipe-heroes | VIPE Heroes | 0x3999877754904d8542ad1845d368fa01a5e6e9a5 | `asset` | ipfs://QmZzox35J5WfXVUuTbQo2LmLFHoPd6Z4BeJByABTtKo4yP/default_{id}.vrm |
 | phettaverse-editions | Phettaverse Editions | 0x41eb9dd376c9a3f1c02e5f3f89f22ad6ae970d51 | `vrm_url` | phettaverse.mypinata.cloud/ipfs/ (per-token) |
@@ -98,6 +98,7 @@ by parsing the NFT.
 | --- | --- | --- |
 | CryptoAvatars | 0xbffd07cc4d32578fe3ccbf8bd0c5ffa8da3fc600 | VRM via cryptoavatars.io API; also mints BAYC/MAYC-derived VRMs |
 | Nouns | 0x9c8ff314c9bc7f6e59a9d9225fb22946427edc03 | Community VRM rigging via nouns.wtf |
+| CyberBrokers | 0x892848074ddea461a15f337250da3ce55580ca85 | PFP collection; no VRM metadata binding after identity split from Genesis Mechs |
 | Voltz | 0xea377cfd0ceab570569d8d37a910071d9e9eb1d4 | VRM via voltz.me vault |
 | Immadegen (VOID) | 0xdb55584e5104505a6b38776ee4dcba7dd6bb25fe | VRM via void-explorer; FBX+glb+VRM shipped |
 | MONA Avatars | 0x773f02bbb852920099931f332089f3fadfbfa4b6 | VRM via monaverse.com |

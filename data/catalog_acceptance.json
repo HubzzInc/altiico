@@ -1,26 +1,26 @@
 {
   "schema": "avatar-catalog-acceptance-v1",
-  "collections": 90,
-  "reportCollections": 69,
-  "scopeCollections": 59,
-  "scopeMissing": 21,
-  "passing": 8,
-  "failing": 82,
+  "collections": 91,
+  "reportCollections": 71,
+  "scopeCollections": 60,
+  "scopeMissing": 20,
+  "passing": 6,
+  "failing": 85,
   "reasonCounts": {
-    "file_access:explicit_access_mode_required": 61,
-    "file_access:ownership_requirement_boolean_required": 61,
-    "project_status:evidenced_status_required": 61,
-    "avatar_inventory:explicit_exhaustive_assets_required": 59,
+    "project_status:evidenced_status_required": 62,
+    "avatar_inventory:explicit_exhaustive_assets_required": 60,
+    "file_access:explicit_access_mode_required": 60,
+    "file_access:ownership_requirement_boolean_required": 60,
     "ip_rights:researched_information_required": 55,
-    "storage:actual_storage_type_required": 49,
-    "catalog_scope:missing_from_completeness_report": 21,
-    "discord:actual_value_required": 20,
-    "x:actual_value_required": 13,
-    "banner:actual_value_required": 8,
-    "launch_date:actual_value_required": 5,
-    "short_description:actual_value_required": 4,
-    "avatar_inventory:all_assets_must_be_avatar_ready": 2,
-    "logo:actual_value_required": 2
+    "storage:actual_storage_type_required": 50,
+    "discord:actual_value_required": 21,
+    "catalog_scope:missing_from_completeness_report": 20,
+    "x:actual_value_required": 16,
+    "banner:actual_value_required": 10,
+    "launch_date:actual_value_required": 6,
+    "short_description:actual_value_required": 5,
+    "avatar_inventory:all_assets_must_be_avatar_ready": 3,
+    "logo:actual_value_required": 3
   },
   "failures": [
     {
@@ -95,6 +95,13 @@
         "avatar_inventory:explicit_exhaustive_assets_required",
         "file_access:explicit_access_mode_required",
         "file_access:ownership_requirement_boolean_required"
+      ]
+    },
+    {
+      "id": "boomboxheads-v2",
+      "name": "Boomboxheads V2",
+      "reasons": [
+        "x:actual_value_required"
       ]
     },
     {
@@ -175,7 +182,6 @@
       "reasons": [
         "project_status:evidenced_status_required",
         "ip_rights:researched_information_required",
-        "storage:actual_storage_type_required",
         "avatar_inventory:explicit_exhaustive_assets_required",
         "file_access:explicit_access_mode_required",
         "file_access:ownership_requirement_boolean_required"
@@ -200,9 +206,20 @@
       "name": "CyberBrokers",
       "reasons": [
         "project_status:evidenced_status_required",
-        "avatar_inventory:explicit_exhaustive_assets_required",
-        "file_access:explicit_access_mode_required",
-        "file_access:ownership_requirement_boolean_required"
+        "storage:actual_storage_type_required",
+        "avatar_inventory:explicit_exhaustive_assets_required"
+      ]
+    },
+    {
+      "id": "cyberbrokers-genesis-mechs",
+      "name": "CyberBrokers Genesis Mechs",
+      "reasons": [
+        "banner:actual_value_required",
+        "logo:actual_value_required",
+        "launch_date:actual_value_required",
+        "project_status:evidenced_status_required",
+        "storage:actual_storage_type_required",
+        "avatar_inventory:explicit_exhaustive_assets_required"
       ]
     },
     {
@@ -318,6 +335,13 @@
         "avatar_inventory:explicit_exhaustive_assets_required",
         "file_access:explicit_access_mode_required",
         "file_access:ownership_requirement_boolean_required"
+      ]
+    },
+    {
+      "id": "NeonGlitch86 Collection (Shape side)",
+      "name": "GARY GRIFTER",
+      "reasons": [
+        "x:actual_value_required"
       ]
     },
     {
@@ -790,6 +814,17 @@
       ]
     },
     {
+      "id": "tubby-cats",
+      "name": "tubby cats by tubby  collective",
+      "reasons": [
+        "banner:actual_value_required",
+        "short_description:actual_value_required",
+        "discord:actual_value_required",
+        "x:actual_value_required",
+        "avatar_inventory:all_assets_must_be_avatar_ready"
+      ]
+    },
+    {
       "id": "vipe-heroes",
       "name": "VIPE Heroes",
       "reasons": [
@@ -864,7 +899,7 @@
         "tier": "B",
         "contract": "0xc1def47cf1e15ee8c2a92f4e0e968372880d18d1",
         "source_section": "Tier B \u2014 VRM exists, but not in token metadata",
-        "source_line": 120
+        "source_line": 121
       }
     },
     {
@@ -877,7 +912,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -890,7 +925,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -903,7 +938,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -916,7 +951,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -929,7 +964,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -942,20 +977,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
-      }
-    },
-    {
-      "id": "tubby-cats",
-      "name": "Tubby Cats",
-      "reasons": [
-        "catalog_scope:missing_from_completeness_report"
-      ],
-      "scope": {
-        "tier": "C",
-        "contract": null,
-        "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -968,7 +990,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -981,7 +1003,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -994,7 +1016,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -1007,7 +1029,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -1020,7 +1042,7 @@
         "tier": "C",
         "contract": null,
         "source_section": "Tier C \u2014 WIP / proof-of-concept / community-led",
-        "source_line": 137
+        "source_line": 138
       }
     },
     {
@@ -1033,7 +1055,7 @@
         "tier": "arweave",
         "contract": null,
         "source_section": "Arweave-native VRM collections (not NFTs, but CC0 VRM avatar registries)",
-        "source_line": 193
+        "source_line": 194
       }
     },
     {
@@ -1046,7 +1068,7 @@
         "tier": "arweave",
         "contract": null,
         "source_section": "Arweave-native VRM collections (not NFTs, but CC0 VRM avatar registries)",
-        "source_line": 193
+        "source_line": 194
       }
     },
     {
@@ -1059,7 +1081,7 @@
         "tier": "arweave",
         "contract": null,
         "source_section": "Arweave-native VRM collections (not NFTs, but CC0 VRM avatar registries)",
-        "source_line": 193
+        "source_line": 194
       }
     }
   ]

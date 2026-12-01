@@ -1,8 +1,8 @@
 {
   "schema": "hubzz-avatars-registry-v1",
   "source": "vrm-catalog",
-  "generated_at": "2026-11-30T05:26:58Z",
-  "snapshot_id": "vrmcat-v1-1515452ec2d19cc1c6e1d094",
+  "generated_at": "2026-12-01T04:02:04Z",
+  "snapshot_id": "vrmcat-v1-e0a649502d664a5f02da2bd3",
   "collections": [
     {
       "slug": "allstarz-psx",
@@ -50,17 +50,17 @@
       "tier": "A"
     },
     {
-      "slug": "cyberbrokers",
-      "name": "CyberBrokers",
-      "description": "CyberBrokers is a first-of-its-kind art collectibles ecosystem centered around 10,001 unique and on-chain CyberBroker NFTs.",
+      "slug": "cyberbrokers-genesis-mechs",
+      "name": "CyberBrokers Genesis Mechs",
+      "description": "CyberBrokers Genesis Mechs 3D mech collection on Ethereum; metadata exposes vrm_url while VRM binary delivery times out unauthenticated.",
       "license": "Unknown",
       "chain": "ethereum",
       "storage_provider": "self-host",
-      "contract": "0x892848074ddea461a15f337250da3ce55580ca85",
-      "banner": "https://image.mux.com/NuIn5CJTDICdkJNwaosKM00d101L47ilFuMLYC2c8301lQ/thumbnail.jpg?time=0",
-      "pfp": "https://i2c.seadn.io/ethereum/d1839286b596401a83a5b77901677529/1263ee327373d92346ff44c129dc40/571263ee327373d92346ff44c129dc40.png",
-      "avatar_count": 10001,
-      "purchase_gated": false,
+      "contract": "0xb286ac8eff9f44e2c377c6770cad5fc78bff9ed6",
+      "banner": null,
+      "pfp": null,
+      "avatar_count": null,
+      "purchase_gated": true,
       "status": "staged",
       "tier": "A"
     },
@@ -406,6 +406,21 @@
       "pfp": "https://i2c.seadn.io/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/1c5b2d3f374818d6cf62ea4f02c3b131.jpeg",
       "avatar_count": 37,
       "purchase_gated": false,
+      "status": "staged",
+      "tier": "B"
+    },
+    {
+      "slug": "cyberbrokers",
+      "name": "CyberBrokers",
+      "description": "CyberBrokers is a first-of-its-kind art collectibles ecosystem centered around 10,001 unique and on-chain CyberBroker NFTs.",
+      "license": "Unknown",
+      "chain": "ethereum",
+      "storage_provider": "self-host",
+      "contract": "0x892848074ddea461a15f337250da3ce55580ca85",
+      "banner": "https://image.mux.com/NuIn5CJTDICdkJNwaosKM00d101L47ilFuMLYC2c8301lQ/thumbnail.jpg?time=0",
+      "pfp": "https://i2c.seadn.io/ethereum/d1839286b596401a83a5b77901677529/1263ee327373d92346ff44c129dc40/571263ee327373d92346ff44c129dc40.png",
+      "avatar_count": 10001,
+      "purchase_gated": true,
       "status": "staged",
       "tier": "B"
     },

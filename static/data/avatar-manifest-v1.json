@@ -1,8 +1,8 @@
 {
   "schema": "https://superyeti.example/schema/avatar-manifest-v1.schema.json",
   "version": "1.0.0",
-  "generated_at": "2026-11-30T05:26:58Z",
-  "snapshot_id": "vrmcat-v1-1515452ec2d19cc1c6e1d094",
+  "generated_at": "2026-12-01T04:02:04Z",
+  "snapshot_id": "vrmcat-v1-e0a649502d664a5f02da2bd3",
   "collections": [
     {
       "id": "eip155:1/erc721:0x6120991c423f3566753d3c6c91a5b50d7d2461b4",
@@ -115,34 +115,18 @@
       }
     },
     {
-      "id": "eip155:1/erc721:0x892848074ddea461a15f337250da3ce55580ca85",
-      "name": "CyberBrokers",
+      "id": "eip155:1/erc721:0xb286ac8eff9f44e2c377c6770cad5fc78bff9ed6",
+      "name": "CyberBrokers Genesis Mechs",
       "tier": "A",
       "identifiers": {
         "chain": "ethereum",
         "chain_id": "1",
-        "contract": "0x892848074ddea461a15f337250da3ce55580ca85",
-        "opensea_slug": "cyberbrokers"
+        "contract": "0xb286ac8eff9f44e2c377c6770cad5fc78bff9ed6",
+        "opensea_slug": "cyberbrokers-genesis-mechs"
       },
       "resolution": {
-        "strategy": "token_metadata",
-        "metadata_url": {
-          "template": "https://m.cyberbrokers.com/eth/mech/{token_id}/metadata.json"
-        },
-        "vrm_pointer": {
-          "json_pointer_candidates": [
-            "/vrm_url",
-            "/vrm",
-            "/asset",
-            "/animation_url",
-            "/files/0/uri"
-          ],
-          "required_mime": [
-            "model/gltf-binary",
-            "model/vrm",
-            "application/octet-stream"
-          ]
-        }
+        "strategy": "url_template",
+        "template": "m.cyberbrokers.com/eth/mech/{id}/files/mech_1k.0.vrm"
       },
       "license": {
         "use_scope": "explicitly_licensed",
@@ -949,6 +933,31 @@
         "corporate_use": false,
         "terminates_on_transfer": false,
         "hate_speech_termination": false
+      }
+    },
+    {
+      "id": "eip155:1/erc721:0x892848074ddea461a15f337250da3ce55580ca85",
+      "name": "CyberBrokers",
+      "tier": "B",
+      "identifiers": {
+        "chain": "ethereum",
+        "chain_id": "1",
+        "contract": "0x892848074ddea461a15f337250da3ce55580ca85",
+        "opensea_slug": "cyberbrokers"
+      },
+      "resolution": {
+        "strategy": "unavailable"
+      },
+      "license": {
+        "use_scope": "explicitly_licensed",
+        "commercial_scope": "personal_profit",
+        "credit": "unknown",
+        "redistribute_original": false,
+        "modify": false,
+        "redistribute_modified": false,
+        "corporate_use": false,
+        "terminates_on_transfer": false,
+        "hate_speech_termination": true
       }
     },
     {
