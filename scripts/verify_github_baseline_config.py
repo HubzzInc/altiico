@@ -133,7 +133,10 @@ def _evaluate_rulesets(rulesets: Any) -> list[str]:
                 current_errors.append(
                     f"{label} pull_request rule must dismiss stale reviews on push"
                 )
-            if not _is_true(parameters.get("require_review_thread_resolution")):
+            if not (
+                _is_true(parameters.get("required_review_thread_resolution"))
+                or _is_true(parameters.get("require_review_thread_resolution"))
+            ):
                 current_errors.append(
                     f"{label} pull_request rule must require review thread resolution"
                 )
