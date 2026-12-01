@@ -1,23 +1,23 @@
 {
-  "schema": "vrm-catalog-completeness-v1",
-  "generatedAt": "2026-08-16T05:42:50.346614+00:00",
-  "policy": "Every required collection research dimension must be concrete or explicitly resolved with evidence; IP rights and file-access gating are independent.",
+  "schema": "avatar-catalog-completeness-v1",
+  "generatedAt": "2026-12-01T04:02:04.348606+00:00",
+  "policy": "Every collection research dimension must be resolved. The usable model dimension may be satisfied by an exhaustive avatar-ready VRM, rigged GLB, or evidence-backed rigged FBX inventory.",
   "summary": {
-    "collections": 69,
-    "complete": 0,
-    "incomplete": 69,
+    "collections": 71,
+    "complete": 6,
+    "incomplete": 65,
     "missingByField": {
-      "banner": 8,
-      "short_description": 4,
-      "discord": 20,
-      "x": 13,
-      "logo": 2,
-      "launch_date": 5,
-      "storage": 48,
-      "vrm_inventory": 66,
+      "banner": 10,
+      "short_description": 5,
+      "discord": 21,
+      "x": 16,
+      "logo": 3,
+      "launch_date": 6,
+      "storage": 50,
+      "avatar_inventory": 60,
       "ip_rights": 55,
-      "file_access": 58,
-      "project_status": 61
+      "file_access": 60,
+      "project_status": 62
     }
   },
   "collections": [
@@ -28,7 +28,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -37,7 +37,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/be985492ced243c491b065000e857e9f/a7d5b13718f23f52185a6687574b14/f0a7d5b13718f23f52185a6687574b14.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/be985492ced243c491b065000e857e9f/a7d5b13718f23f52185a6687574b14/f0a7d5b13718f23f52185a6687574b14.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -86,7 +86,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -94,11 +95,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 3325,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -110,7 +129,7 @@
       "missing": [
         "discord",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -119,7 +138,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/d63418d62e414e37bd3989c3835adc13/2a520f4dd35eb349e442f44794d90e/1c2a520f4dd35eb349e442f44794d90e.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/d63418d62e414e37bd3989c3835adc13/2a520f4dd35eb349e442f44794d90e/1c2a520f4dd35eb349e442f44794d90e.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -166,7 +185,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -174,11 +194,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 14833,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -189,7 +227,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -198,7 +236,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/640b84d94a2a448ca4c128acca7fa168/8b5f69cd632c6a8e7b52dcbb3795fd/7a8b5f69cd632c6a8e7b52dcbb3795fd.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/640b84d94a2a448ca4c128acca7fa168/8b5f69cd632c6a8e7b52dcbb3795fd/7a8b5f69cd632c6a8e7b52dcbb3795fd.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -247,7 +285,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -255,11 +294,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 2500,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -270,7 +327,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -279,7 +336,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/arbitrum/1103ac9fa7314be5a4e3b6143344aa81/b6d6ccb4185047d40a71d9a5386217/f2b6d6ccb4185047d40a71d9a5386217.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/arbitrum/1103ac9fa7314be5a4e3b6143344aa81/b6d6ccb4185047d40a71d9a5386217/f2b6d6ccb4185047d40a71d9a5386217.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -328,7 +385,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -336,11 +394,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9993,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -353,7 +429,7 @@
         "discord",
         "x",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -362,7 +438,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/arbitrum/ce574fe0317646679ac78468d26e0f41/761d14e8a32c0a3bce4e8b0087d77e/54761d14e8a32c0a3bce4e8b0087d77e.png?fit=inside",
+          "value": "https://i2c.seadn.io/arbitrum/ce574fe0317646679ac78468d26e0f41/761d14e8a32c0a3bce4e8b0087d77e/54761d14e8a32c0a3bce4e8b0087d77e.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -407,7 +483,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -415,11 +492,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 2000,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -429,7 +524,7 @@
       "tier": "B",
       "complete": false,
       "missing": [
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -438,7 +533,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/2d0cdced8a604a7894157cd654fd270e/58f78e61b7e2d8d0885d45a5d55b2d/5258f78e61b7e2d8d0885d45a5d55b2d.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/2d0cdced8a604a7894157cd654fd270e/58f78e61b7e2d8d0885d45a5d55b2d/5258f78e61b7e2d8d0885d45a5d55b2d.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -475,21 +570,25 @@
           "ok": false,
           "state": "partial",
           "value": {
-            "known_urls": 1,
+            "known_urls": 7,
             "expected": 26617,
             "coverage": "partial"
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 6,
+            "avatar_rows_with_url": 6
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -497,11 +596,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 7,
+            "expected": 26617,
+            "formats": {
+              "vrm": 7
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -511,13 +630,13 @@
       "tier": "A",
       "complete": false,
       "missing": [
-        "vrm_inventory"
+        "x"
       ],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/bc80446794d9428a9a8eb800b2e8ef8e/103cf6838291bc65ea81e7d60f5fb5/30103cf6838291bc65ea81e7d60f5fb5.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/bc80446794d9428a9a8eb800b2e8ef8e/103cf6838291bc65ea81e7d60f5fb5/30103cf6838291bc65ea81e7d60f5fb5.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -552,10 +671,8 @@
           ]
         },
         "x": {
-          "ok": true,
-          "state": "present",
-          "value": "https://x.com/boomboxheads",
-          "source": "collections.twitter_username"
+          "ok": false,
+          "state": "missing"
         },
         "logo": {
           "ok": true,
@@ -570,24 +687,28 @@
           "source": "collections.release_date"
         },
         "vrm_inventory": {
-          "ok": false,
-          "state": "partial",
+          "ok": true,
+          "state": "present",
           "value": {
-            "known_urls": 2,
+            "known_urls": 421,
             "expected": 420,
-            "coverage": "partial"
+            "coverage": "complete"
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 420,
+            "avatar_rows_with_url": 420
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -616,7 +737,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "public_gateway_verification",
@@ -632,8 +753,8 @@
             }
           ],
           "detail": {
-            "access_url": "ipfs://QmURAuSRmFFAyragN3h6M6thhMhBPQmNgoNJApDSvob3D5/",
-            "note": "All 420 VRM files are served from public IPFS gateways (ipfs.io, dweb.link, cloudflare-ipfs.com) without an NFT, wallet, or account; the collection is CC0."
+            "requires_ownership": false,
+            "access_url": "ipfs://QmURAuSRmFFAyragN3h6M6thhMhBPQmNgoNJApDSvob3D5/"
           }
         },
         "project_status": {
@@ -661,6 +782,19 @@
               "note": "Release date 2023-04-17; capped supply 420 minted; only 5 recorded sales with no ongoing mint."
             }
           ]
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 420,
+            "expected": 420,
+            "formats": {
+              "vrm": 420
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -671,7 +805,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -680,7 +814,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/28bdb78edecd459281839dabe3fe03b4/1c22b66811b2cb1553c8056d4c1039/b61c22b66811b2cb1553c8056d4c1039.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/28bdb78edecd459281839dabe3fe03b4/1c22b66811b2cb1553c8056d4c1039/b61c22b66811b2cb1553c8056d4c1039.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -729,7 +863,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -737,11 +872,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 333,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -752,7 +905,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -761,7 +914,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/06707fc398494145beb98d528ad80910/7198006332fca3856d8d8a97acb972/da7198006332fca3856d8d8a97acb972.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/06707fc398494145beb98d528ad80910/7198006332fca3856d8d8a97acb972/da7198006332fca3856d8d8a97acb972.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -810,7 +963,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -818,11 +972,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9640,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -833,7 +1005,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -891,7 +1063,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -899,11 +1072,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 19764,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -914,7 +1105,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -923,7 +1114,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/collection/clonex/image_type_hero_desktop/8ea089ae2615d847c20807c471ade4/938ea089ae2615d847c20807c471ade4.png?fit=inside",
+          "value": "https://i2c.seadn.io/collection/clonex/image_type_hero_desktop/8ea089ae2615d847c20807c471ade4/938ea089ae2615d847c20807c471ade4.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -972,7 +1163,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -980,11 +1172,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 19764,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -995,7 +1205,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1004,7 +1214,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/71d8af68369941ae89789f3c6e25893c/45db96c86fa1ee1aec078db5113a11/5145db96c86fa1ee1aec078db5113a11.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/71d8af68369941ae89789f3c6e25893c/45db96c86fa1ee1aec078db5113a11/5145db96c86fa1ee1aec078db5113a11.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1053,7 +1263,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -1061,11 +1272,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9999,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1076,7 +1305,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1085,7 +1314,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/30a8108c3ade358faf12dd0d79f13455/6b2eac8788e61d600d0ed337026252/a36b2eac8788e61d600d0ed337026252.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/30a8108c3ade358faf12dd0d79f13455/6b2eac8788e61d600d0ed337026252/a36b2eac8788e61d600d0ed337026252.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1134,7 +1363,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -1142,11 +1372,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 300,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1154,15 +1402,13 @@
       "id": "a3ac-0xc49a9a",
       "name": "Chibi Apes",
       "tier": "C",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/fb3d3e03a02b4d6fa1ba55f9bc8e810a/374e63754cee5adf072054ef33f421/21374e63754cee5adf072054ef33f421.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/fb3d3e03a02b4d6fa1ba55f9bc8e810a/374e63754cee5adf072054ef33f421/21374e63754cee5adf072054ef33f421.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1213,7 +1459,18 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_collection_3d_documentation",
+              "source": "https://cdn.chibilabs.dev/apes/GLBs/{id}.glb",
+              "observed_at": "2026-08-15",
+              "note": "Per-token rigged GLB files are served from the project's public CDN."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -1239,7 +1496,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "official_collection_3d_documentation",
@@ -1260,8 +1517,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://cdn.chibilabs.dev/apes/GLBs/{id}.glb",
-            "note": "The Chibi Apes GLB CDN is publicly addressable without authentication; the on-chain token metadata publishes the URL directly. Owners and non-owners alike can fetch the avatar model."
+            "requires_ownership": false,
+            "access_url": "https://cdn.chibilabs.dev/apes/GLBs/{id}.glb"
           }
         },
         "project_status": {
@@ -1284,6 +1541,19 @@
             }
           ],
           "detail": "Chibi Labs remains an active collection project. The on-chain mint is closed but the 3D avatar viewer and CDN continue to serve live rigged GLB files for every minted token."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 1,
+            "expected": 2998,
+            "formats": {
+              "glb": 1
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1291,15 +1561,13 @@
       "id": "chuddie",
       "name": "Chuddies",
       "tier": "A",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/459eb6282f154387a283abe3e566d302/0572ce57413f3171f554e37c1940f7/610572ce57413f3171f554e37c1940f7.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/459eb6282f154387a283abe3e566d302/0572ce57413f3171f554e37c1940f7/610572ce57413f3171f554e37c1940f7.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1310,9 +1578,23 @@
         },
         "discord": {
           "ok": true,
-          "state": "present",
+          "state": "sunset",
           "value": "https://discord.gg/BBW7e54P99",
-          "source": "collections.discord_url"
+          "source": "catalog_research",
+          "evidence": [
+            {
+              "kind": "official_collection_description",
+              "source": "https://opensea.io/collection/chuddie",
+              "observed_at": "2026-08-16",
+              "note": "OpenSea collection description (API v2) contains the line 'Discord: https://discord.gg/BBW7e54P99'."
+            },
+            {
+              "kind": "live_surface_check",
+              "source": "https://discord.com/api/v10/invites/BBW7e54P99",
+              "observed_at": "2026-08-16",
+              "note": "Discord API resolves the published invite to code 50270 'Invite is expired' (not 10006 'Unknown Invite'), showing the code existed but has expired."
+            }
+          ]
         },
         "x": {
           "ok": true,
@@ -1336,21 +1618,38 @@
           "ok": false,
           "state": "partial",
           "value": {
-            "known_urls": 1,
+            "known_urls": 3001,
             "expected": 4875,
             "coverage": "partial"
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 3000,
+            "avatar_rows_with_url": 3000
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
-          "value": "https",
-          "source": "vrm_urls"
+          "value": "ipfs",
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_public_archive_listing",
+              "source": "https://ipfs.io/ipfs/bafybeiaplpkifduvx7ma7d2x7zrhdszhubf7lj3jmb5wxujkxedxxpziiq/",
+              "observed_at": "2026-08-16",
+              "note": "IPFS directory listing enumerates exactly 3000 .vrm files (1.vrm-3000.vrm) with no gaps; archive lane is exhaustive for the files it publishes."
+            },
+            {
+              "kind": "official_public_archive_listing",
+              "source": "https://dweb.link/ipfs/bafybeiaplpkifduvx7ma7d2x7zrhdszhubf7lj3jmb5wxujkxedxxpziiq/",
+              "observed_at": "2026-08-16",
+              "note": "Second public gateway (dweb.link) confirms the same 3000-file VRM archive listing."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -1376,7 +1675,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "public_gateway_verification",
@@ -1386,8 +1685,8 @@
             }
           ],
           "detail": {
-            "access_url": "ipfs://bafybeiaplpkifduvx7ma7d2x7zrhdszhubf7lj3jmb5wxujkxedxxpziiq/",
-            "note": "All 3000 VRM files are served from public IPFS gateways (ipfs.io, dweb.link, cloudflare-ipfs.com, pinata, nftstorage.link, w3s.link) without an NFT, wallet, or account check."
+            "requires_ownership": false,
+            "access_url": "ipfs://bafybeiaplpkifduvx7ma7d2x7zrhdszhubf7lj3jmb5wxujkxedxxpziiq/"
           }
         },
         "project_status": {
@@ -1409,6 +1708,19 @@
               "note": "OpenSea collection record: created 2023-06-26, total supply 4875."
             }
           ]
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 3001,
+            "expected": 4875,
+            "formats": {
+              "vrm": 3001
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1418,8 +1730,7 @@
       "tier": "B",
       "complete": false,
       "missing": [
-        "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1428,7 +1739,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/58362eb2ad6a4671a8c2300ade5589cf/7c8bef83d7eca9459c0516393c4773/b87c8bef83d7eca9459c0516393c4773.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/58362eb2ad6a4671a8c2300ade5589cf/7c8bef83d7eca9459c0516393c4773/b87c8bef83d7eca9459c0516393c4773.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1463,11 +1774,11 @@
         },
         "vrm_inventory": {
           "ok": false,
-          "state": "unknown",
+          "state": "partial",
           "value": {
-            "known_urls": 0,
+            "known_urls": 1,
             "expected": 583,
-            "coverage": "unknown"
+            "coverage": "partial"
           },
           "source": "avatars+collection",
           "detail": {
@@ -1476,8 +1787,14 @@
           }
         },
         "storage": {
-          "ok": false,
-          "state": "unknown"
+          "ok": true,
+          "state": "present",
+          "value": "arweave",
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -1485,11 +1802,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 583,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1502,7 +1839,7 @@
         "banner",
         "short_description",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1556,7 +1893,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -1564,29 +1902,47 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 37,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
     {
       "id": "cyberbrokers",
       "name": "CyberBrokers",
-      "tier": "A",
+      "tier": "B",
       "complete": false,
       "missing": [
-        "vrm_inventory",
-        "file_access",
+        "storage",
+        "avatar_inventory",
         "project_status"
       ],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/NuIn5CJTDICdkJNwaosKM00d101L47ilFuMLYC2c8301lQ/high.mp4",
+          "value": "https://image.mux.com/NuIn5CJTDICdkJNwaosKM00d101L47ilFuMLYC2c8301lQ/thumbnail.jpg?time=0",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1621,11 +1977,11 @@
         },
         "vrm_inventory": {
           "ok": false,
-          "state": "partial",
+          "state": "unknown",
           "value": {
-            "known_urls": 1,
+            "known_urls": 0,
             "expected": 10001,
-            "coverage": "partial"
+            "coverage": "unknown"
           },
           "source": "avatars+collection",
           "detail": {
@@ -1634,10 +1990,9 @@
           }
         },
         "storage": {
-          "ok": true,
-          "state": "present",
-          "value": "https",
-          "source": "vrm_urls"
+          "ok": false,
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": true,
@@ -1663,12 +2018,144 @@
           "source": "license_dimensions"
         },
         "file_access": {
-          "ok": false,
-          "state": "unknown"
+          "ok": true,
+          "state": "present",
+          "value": "holder_gated",
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": true,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 10001,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
+        }
+      }
+    },
+    {
+      "id": "cyberbrokers-genesis-mechs",
+      "name": "CyberBrokers Genesis Mechs",
+      "tier": "A",
+      "complete": false,
+      "missing": [
+        "banner",
+        "logo",
+        "launch_date",
+        "storage",
+        "avatar_inventory",
+        "project_status"
+      ],
+      "fields": {
+        "banner": {
+          "ok": false,
+          "state": "missing"
+        },
+        "short_description": {
+          "ok": true,
+          "state": "present",
+          "value": "CyberBrokers Genesis Mechs 3D mech collection on Ethereum; metadata exposes vrm_url while VRM binary delivery times out unauthenticated.",
+          "source": "derived:description"
+        },
+        "discord": {
+          "ok": true,
+          "state": "present",
+          "value": "https://discord.gg/cyberbrokers",
+          "source": "collections.discord_url"
+        },
+        "x": {
+          "ok": true,
+          "state": "present",
+          "value": "https://x.com/CyberBrokers_",
+          "source": "collections.twitter_username"
+        },
+        "logo": {
+          "ok": false,
+          "state": "missing"
+        },
+        "launch_date": {
+          "ok": false,
+          "state": "missing"
+        },
+        "vrm_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_urls": 0,
+            "expected": null,
+            "coverage": "unknown"
+          },
+          "source": "avatars+collection",
+          "detail": {
+            "avatar_rows": 0,
+            "avatar_rows_with_url": 0
+          }
+        },
+        "storage": {
+          "ok": false,
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
+        },
+        "ip_rights": {
+          "ok": true,
+          "state": "present",
+          "value": {
+            "license": "Holder commercial license",
+            "category": "yellow",
+            "allowed_user": "explicitlylicensedperson",
+            "redistribution": "unknown",
+            "dimensions": {
+              "collection_id": "cyberbrokers-genesis-mechs",
+              "color": "yellow",
+              "confidence": "collection",
+              "use_scope": "explicitly_licensed",
+              "commercial_scope": "personal_profit",
+              "credit": null,
+              "redistribute_original": null,
+              "modify": null,
+              "redistribute_modified": null,
+              "reason_codes": "[]"
+            }
+          },
+          "source": "license_dimensions"
+        },
+        "file_access": {
+          "ok": true,
+          "state": "present",
+          "value": "holder_gated",
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": true,
+            "access_url": null
+          }
+        },
+        "project_status": {
+          "ok": false,
+          "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": null,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1679,7 +2166,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1688,7 +2175,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/3199edf15ef0433c9e71486f5d9fe28a/d84fcfbc5571f9bf40cb09f01d490b/37d84fcfbc5571f9bf40cb09f01d490b.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/3199edf15ef0433c9e71486f5d9fe28a/d84fcfbc5571f9bf40cb09f01d490b/37d84fcfbc5571f9bf40cb09f01d490b.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1737,7 +2224,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -1745,11 +2233,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 6967,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1763,7 +2269,7 @@
         "discord",
         "x",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1772,7 +2278,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/f81e5b5005204d649b518ea9e791f345/19ff8f58bfe29e37ac398f31dcb21a/8419ff8f58bfe29e37ac398f31dcb21a.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/f81e5b5005204d649b518ea9e791f345/19ff8f58bfe29e37ac398f31dcb21a/8419ff8f58bfe29e37ac398f31dcb21a.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1815,7 +2321,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -1823,11 +2330,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 114,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1835,15 +2360,13 @@
       "id": "dickbuttverse",
       "name": "DickButtVerse",
       "tier": "A",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/6722cfc96770485f8272155b5d028207/b782ac2acc219e2542714c7ca169ea/47b782ac2acc219e2542714c7ca169ea.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/6722cfc96770485f8272155b5d028207/b782ac2acc219e2542714c7ca169ea/47b782ac2acc219e2542714c7ca169ea.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -1880,21 +2403,32 @@
           "ok": false,
           "state": "partial",
           "value": {
-            "known_urls": 1,
+            "known_urls": 2,
             "expected": 5363,
             "coverage": "partial"
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 2,
+            "avatar_rows_with_url": 2
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_vrm_template",
+              "source": "https://small.deccdn.com/paths/dbvTour/3dassets/assets/sept30/vrm/{id}.vrm",
+              "observed_at": "2026-08-15",
+              "note": "Per-token VRM files are served from the project's public digitalocean CDN."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -1923,7 +2457,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "official_vrm_template",
@@ -1944,8 +2478,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://small.deccdn.com/paths/dbvTour/3dassets/assets/sept30/vrm/{id}.vrm",
-            "note": "The DickButtVerse VRM CDN is publicly addressable without authentication; the on-chain collection license is non-commercial but does not gate access to the file. The per-token URL is consistent with the public 3D asset viewer described on the official site."
+            "requires_ownership": false,
+            "access_url": "https://small.deccdn.com/paths/dbvTour/3dassets/assets/sept30/vrm/{id}.vrm"
           }
         },
         "project_status": {
@@ -1968,6 +2502,19 @@
             }
           ],
           "detail": "DickButtVerse is a holder-only community; the on-chain NFT continues to be traded but the project's web3D viewer is the only remaining live surface."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 2,
+            "expected": 5363,
+            "formats": {
+              "vrm": 2
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -1978,7 +2525,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -1987,7 +2534,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/9fed922fb6de4c9a827b62e6a77478a1/f3759a125294e11917c8591651f803/30f3759a125294e11917c8591651f803.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/9fed922fb6de4c9a827b62e6a77478a1/f3759a125294e11917c8591651f803/30f3759a125294e11917c8591651f803.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2036,7 +2583,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2044,11 +2592,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 788,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2059,7 +2625,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2068,7 +2634,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/7c19a766bbb14d1790ddda50bfdacaaf/5a06900a8c3df0e9ee2d54221a1a17/f45a06900a8c3df0e9ee2d54221a1a17.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/7c19a766bbb14d1790ddda50bfdacaaf/5a06900a8c3df0e9ee2d54221a1a17/f45a06900a8c3df0e9ee2d54221a1a17.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2117,7 +2683,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2125,11 +2692,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 10000,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2144,7 +2729,7 @@
         "x",
         "launch_date",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2194,7 +2779,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2202,11 +2788,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": null,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2217,7 +2821,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2226,7 +2830,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/01cc33772c584a8897dbfa65c320a702/a30ad0e09f43e27e841cca32b500d3/15a30ad0e09f43e27e841cca32b500d3.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/01cc33772c584a8897dbfa65c320a702/a30ad0e09f43e27e841cca32b500d3/15a30ad0e09f43e27e841cca32b500d3.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2275,7 +2879,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2283,11 +2888,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9999,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2298,7 +2921,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2307,7 +2930,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/c804bfb418d74e4aabb4f34c784c2b5d/abe9d150db8687d21ec89a1c6c0dac/a0abe9d150db8687d21ec89a1c6c0dac.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/c804bfb418d74e4aabb4f34c784c2b5d/abe9d150db8687d21ec89a1c6c0dac/a0abe9d150db8687d21ec89a1c6c0dac.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2356,7 +2979,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2364,11 +2988,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9986,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2376,15 +3018,13 @@
       "id": "forgottenruneswizardscult",
       "name": "Forgotten Runes Wizards Cult",
       "tier": "A",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/5c1e776de37f42508da92ed914f65016/3a1695a7f59eb5765b7ca0081c7f7c/9a3a1695a7f59eb5765b7ca0081c7f7c.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/5c1e776de37f42508da92ed914f65016/3a1695a7f59eb5765b7ca0081c7f7c/9a3a1695a7f59eb5765b7ca0081c7f7c.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2435,7 +3075,18 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_vrm_template",
+              "source": "https://nftz.forgottenrunes.com/dev/3d/wizards/{id}/wizard_{id}.vrm",
+              "observed_at": "2026-08-15",
+              "note": "Per-token VRM files are served from the project's own HTTPS endpoint."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -2462,9 +3113,9 @@
         },
         "file_access": {
           "ok": true,
-          "state": "holder_gated",
+          "state": "present",
           "value": "holder_gated",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "official_vrm_template",
@@ -2484,8 +3135,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://nftz.forgottenrunes.com/dev/3d/wizards/{id}/wizard_{id}.vrm",
-            "note": "The Forgotten Runes VRM endpoint is publicly addressable by token ID; the holders' experience is gated by the holder-facing portal that exposes the link. The per-token URL is consistent with the public wizard download flow described on the official site."
+            "requires_ownership": true,
+            "access_url": "https://nftz.forgottenrunes.com/dev/3d/wizards/{id}/wizard_{id}.vrm"
           }
         },
         "project_status": {
@@ -2507,6 +3158,19 @@
             }
           ],
           "detail": "Forgotten Runes remains an active community-driven wizard lore project. The official site continues to publish wizard lore and the on-chain tokenURI surface remains live."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 1,
+            "expected": 9944,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2518,7 +3182,7 @@
       "missing": [
         "discord",
         "x",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2527,7 +3191,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/c8e1fdd39a5749b6949d85619a8a8bab/572aabedff827fb6a391e9b86b6b54/34572aabedff827fb6a391e9b86b6b54.gif?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/c8e1fdd39a5749b6949d85619a8a8bab/572aabedff827fb6a391e9b86b6b54/34572aabedff827fb6a391e9b86b6b54.gif",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2574,7 +3238,11 @@
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -2582,11 +3250,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 400,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2596,7 +3284,7 @@
       "tier": "C",
       "complete": false,
       "missing": [
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2605,7 +3293,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/0bdb2c2048df4d2e962e6133cec05ad7/4999b66fd3aed9f9d03432b255e128/fe4999b66fd3aed9f9d03432b255e128.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/0bdb2c2048df4d2e962e6133cec05ad7/4999b66fd3aed9f9d03432b255e128/fe4999b66fd3aed9f9d03432b255e128.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2656,7 +3344,11 @@
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -2664,11 +3356,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 8074,
+            "formats": {
+              "glb": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2678,13 +3390,13 @@
       "tier": "A",
       "complete": false,
       "missing": [
-        "vrm_inventory"
+        "x"
       ],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/d356cb35798b46a79853506ee9d7a41f/a91618ce5034f6d8078d31c8872b5e/92a91618ce5034f6d8078d31c8872b5e.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/d356cb35798b46a79853506ee9d7a41f/a91618ce5034f6d8078d31c8872b5e/92a91618ce5034f6d8078d31c8872b5e.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2713,10 +3425,8 @@
           ]
         },
         "x": {
-          "ok": true,
-          "state": "present",
-          "value": "https://x.com/neonglitch86",
-          "source": "collections.twitter_username"
+          "ok": false,
+          "state": "missing"
         },
         "logo": {
           "ok": true,
@@ -2748,7 +3458,11 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -2777,7 +3491,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "public_repository_verification",
@@ -2787,8 +3501,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://raw.githubusercontent.com/neonglitch86/vrm/main/",
-            "note": "The VRM archive is served from a public GitHub repository; raw URLs download without an NFT, wallet, or account."
+            "requires_ownership": false,
+            "access_url": "https://raw.githubusercontent.com/neonglitch86/vrm/main/"
           }
         },
         "project_status": {
@@ -2810,6 +3524,19 @@
               "note": "Collection launch date 2024-03-06; no ongoing mint or project activity observed."
             }
           ]
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 46,
+            "expected": 27,
+            "formats": {
+              "vrm": 46
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2821,13 +3548,14 @@
       "missing": [
         "discord",
         "x",
+        "file_access",
         "project_status"
       ],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/optimism/3d2029e63ce44d1eb68c0c48a7e15e79/5f5bdf8034ef6e9838f017d4ba22a5/3f5f5bdf8034ef6e9838f017d4ba22a5.png?fit=inside",
+          "value": "https://i2c.seadn.io/optimism/3d2029e63ce44d1eb68c0c48a7e15e79/5f5bdf8034ef6e9838f017d4ba22a5/3f5f5bdf8034ef6e9838f017d4ba22a5.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2877,7 +3605,11 @@
             "https",
             "ipfs"
           ],
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -2903,14 +3635,32 @@
           "source": "license_dimensions"
         },
         "file_access": {
-          "ok": true,
-          "state": "present",
-          "value": "public",
-          "source": "avatars.is_public"
+          "ok": false,
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 61,
+            "expected": 60,
+            "formats": {
+              "vrm": 61
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -2921,7 +3671,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -2930,7 +3680,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/2fc449d7079d44edbf978d23440c304e/da0dc8dd86ee98877ea5c24eb9e645/7ada0dc8dd86ee98877ea5c24eb9e645.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/2fc449d7079d44edbf978d23440c304e/da0dc8dd86ee98877ea5c24eb9e645/7ada0dc8dd86ee98877ea5c24eb9e645.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -2979,7 +3729,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -2987,11 +3738,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 11101,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3002,7 +3771,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3011,7 +3780,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/eRWkKnZfQ4NOi3AIxiMZ700nml013345CLIW00KAAEOO5k/high.mp4",
+          "value": "https://image.mux.com/eRWkKnZfQ4NOi3AIxiMZ700nml013345CLIW00KAAEOO5k/thumbnail.jpg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3060,7 +3829,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3068,11 +3838,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 5555,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3085,7 +3873,7 @@
         "discord",
         "x",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3094,7 +3882,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/collection/koala-2025-collectors-briefcase/image_type_hero_desktop/8117bca7474090727fd0cf98c94f35/a28117bca7474090727fd0cf98c94f35.png?fit=inside",
+          "value": "https://i2c.seadn.io/collection/koala-2025-collectors-briefcase/image_type_hero_desktop/8117bca7474090727fd0cf98c94f35/a28117bca7474090727fd0cf98c94f35.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3139,7 +3927,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3147,11 +3936,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 499,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3164,7 +3971,7 @@
         "discord",
         "x",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3173,7 +3980,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/cb057e529dcb4af9b4076f64f27d0346/cf93a540417d3de5e03456c1b4cf0e/dccf93a540417d3de5e03456c1b4cf0e.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/cb057e529dcb4af9b4076f64f27d0346/cf93a540417d3de5e03456c1b4cf0e/dccf93a540417d3de5e03456c1b4cf0e.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3218,7 +4025,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3226,11 +4034,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 67,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3238,15 +4064,13 @@
       "id": "meebits",
       "name": "Meebits",
       "tier": "A",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/333a4a1b74694e5b8b12d9a6983ec00d/eed39f76506b4baf71005d7127d0df/cbeed39f76506b4baf71005d7127d0df.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/333a4a1b74694e5b8b12d9a6983ec00d/eed39f76506b4baf71005d7127d0df/cbeed39f76506b4baf71005d7127d0df.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3283,21 +4107,32 @@
           "ok": false,
           "state": "partial",
           "value": {
-            "known_urls": 1,
+            "known_urls": 3,
             "expected": 20000,
             "coverage": "partial"
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 3,
+            "avatar_rows_with_url": 3
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_vrm_template",
+              "source": "https://api.meebits.app/v2/3d/larvalabs_vrm/{id}",
+              "observed_at": "2026-08-15",
+              "note": "Per-token VRM files are served from the project larvabots API."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -3326,7 +4161,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "official_vrm_template",
@@ -3347,8 +4182,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://api.meebits.app/v2/3d/larvalabs_vrm/{id}",
-            "note": "The Meebits VRM API is publicly addressable without authentication. The project is operated by Yuga Labs and the assets are publicly available for download."
+            "requires_ownership": false,
+            "access_url": "https://api.meebits.app/v2/3d/larvalabs_vrm/{id}"
           }
         },
         "project_status": {
@@ -3371,6 +4206,19 @@
             }
           ],
           "detail": "Meebits remains an active avatar series under Yuga Labs. The latest 3D mesh and VRM API continues to serve validated per-token VRM files."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 3,
+            "expected": 20000,
+            "formats": {
+              "vrm": 3
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3381,7 +4229,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3390,7 +4238,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/8d2c0cf48a834b7d9c4bc33e66e05f8c/93abada411c66fee76c3a2751e7c35/1d93abada411c66fee76c3a2751e7c35.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/8d2c0cf48a834b7d9c4bc33e66e05f8c/93abada411c66fee76c3a2751e7c35/1d93abada411c66fee76c3a2751e7c35.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3439,7 +4287,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3447,11 +4296,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 7777,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3461,7 +4328,7 @@
       "tier": "A",
       "complete": false,
       "missing": [
-        "vrm_inventory",
+        "avatar_inventory",
         "file_access",
         "project_status"
       ],
@@ -3469,7 +4336,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/299a4d5b8f3547559afa14673e46cd2c/f9ba6b040d52b6a6a53a1b79c27694/56f9ba6b040d52b6a6a53a1b79c27694.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/299a4d5b8f3547559afa14673e46cd2c/f9ba6b040d52b6a6a53a1b79c27694/56f9ba6b040d52b6a6a53a1b79c27694.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3520,7 +4387,11 @@
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -3547,11 +4418,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 1354,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3562,7 +4453,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3571,7 +4462,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/76b26d67b0014752ab9f9da1e8dd7909/b1e2d9a2f5d66b578c2f8b98fc7327/10b1e2d9a2f5d66b578c2f8b98fc7327.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/76b26d67b0014752ab9f9da1e8dd7909/b1e2d9a2f5d66b578c2f8b98fc7327/10b1e2d9a2f5d66b578c2f8b98fc7327.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3620,7 +4511,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3628,11 +4520,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 4721,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3647,7 +4557,7 @@
         "x",
         "launch_date",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3697,7 +4607,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3705,11 +4616,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": null,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3717,15 +4646,13 @@
       "id": "misfitpixels",
       "name": "MisfitPIXELS",
       "tier": "A",
-      "complete": false,
-      "missing": [
-        "vrm_inventory"
-      ],
+      "complete": true,
+      "missing": [],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/t8FE49Q1NCYDLeVTw6GO4fH5UaPz01ZyKO01gmelY8I01s/high.mp4",
+          "value": "https://image.mux.com/t8FE49Q1NCYDLeVTw6GO4fH5UaPz01ZyKO01gmelY8I01s/thumbnail.jpg?time=0",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3776,7 +4703,18 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "official_collection_3d_documentation",
+              "source": "https://misfitpixels.xyz/assets/misfits/01_100/{id}/MisfitPixels.vrm",
+              "observed_at": "2026-08-15",
+              "note": "Per-token VRM files are served from the project's public CDN."
+            }
+          ],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -3802,7 +4740,7 @@
           "ok": true,
           "state": "present",
           "value": "public",
-          "source": "catalog_research",
+          "source": "avatar_inventory.access",
           "evidence": [
             {
               "kind": "official_collection_3d_documentation",
@@ -3823,8 +4761,8 @@
             }
           ],
           "detail": {
-            "access_url": "https://misfitpixels.xyz/assets/misfits/01_100/{id}/MisfitPixels.vrm",
-            "note": "The MisfitPIXELS CDN is publicly addressable without authentication; the on-chain token metadata publishes the URL directly. Owners and non-owners alike can fetch the avatar model."
+            "requires_ownership": false,
+            "access_url": "https://misfitpixels.xyz/assets/misfits/01_100/{id}/MisfitPixels.vrm"
           }
         },
         "project_status": {
@@ -3847,6 +4785,19 @@
             }
           ],
           "detail": "MisfitPIXELS remains an active collection project. The on-chain mint is closed but the 3D avatar delivery and metadata service continue to serve live VRM/FBX/GLB/GLTF files for every minted token."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 1,
+            "expected": 1000,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3857,7 +4808,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3866,7 +4817,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/nNpo7GoILB3uB9JuFZTNq6n3OZoL2rET9ciUom1jVwA/high.mp4",
+          "value": "https://image.mux.com/nNpo7GoILB3uB9JuFZTNq6n3OZoL2rET9ciUom1jVwA/thumbnail.jpg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -3915,7 +4866,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -3923,11 +4875,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9999,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -3941,7 +4911,7 @@
         "short_description",
         "discord",
         "x",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -3985,15 +4955,19 @@
           },
           "source": "avatars+collection",
           "detail": {
-            "avatar_rows": 0,
-            "avatar_rows_with_url": 0
+            "avatar_rows": 1,
+            "avatar_rows_with_url": 1
           }
         },
         "storage": {
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -4001,11 +4975,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 41,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4019,6 +5013,8 @@
         "discord",
         "x",
         "launch_date",
+        "avatar_inventory",
+        "file_access",
         "project_status"
       ],
       "fields": {
@@ -4071,7 +5067,11 @@
             "https",
             "ipfs"
           ],
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -4097,14 +5097,32 @@
           "source": "license_dimensions"
         },
         "file_access": {
-          "ok": true,
-          "state": "present",
-          "value": "public",
-          "source": "avatars.is_public"
+          "ok": false,
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 12,
+            "expected": null,
+            "formats": {
+              "vrm": 12
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4115,7 +5133,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4124,7 +5142,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/f9c6539a7d0d4d94a1f22dd441a9b81b/30e70fecf6a12e342d2c6f157c8f31/3e30e70fecf6a12e342d2c6f157c8f31.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/f9c6539a7d0d4d94a1f22dd441a9b81b/30e70fecf6a12e342d2c6f157c8f31/3e30e70fecf6a12e342d2c6f157c8f31.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4173,7 +5191,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4181,11 +5200,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 8875,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4197,7 +5234,7 @@
       "missing": [
         "discord",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4206,7 +5243,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/45bee2f49bf744628270ed7e17da9b99/3abb29c00bf1d0692ccd932e34dc24/ee3abb29c00bf1d0692ccd932e34dc24.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/45bee2f49bf744628270ed7e17da9b99/3abb29c00bf1d0692ccd932e34dc24/ee3abb29c00bf1d0692ccd932e34dc24.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4242,7 +5279,7 @@
           "state": "unknown",
           "value": {
             "known_urls": 0,
-            "expected": 1965,
+            "expected": 2054,
             "coverage": "unknown"
           },
           "source": "avatars+collection",
@@ -4253,7 +5290,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4261,11 +5299,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 2054,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4276,7 +5332,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4285,7 +5341,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/02fae9e1de4845b6a0908867cd6d31b8/407e6a807d0e1ccc48f0fe260da195/e8407e6a807d0e1ccc48f0fe260da195.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/02fae9e1de4845b6a0908867cd6d31b8/407e6a807d0e1ccc48f0fe260da195/e8407e6a807d0e1ccc48f0fe260da195.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4334,7 +5390,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4342,11 +5399,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 2390,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4357,7 +5432,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4366,7 +5441,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/8409318f88cf40eebc78000b5aeb66db/86d81195209767685cb1785a49f037/dc86d81195209767685cb1785a49f037.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/8409318f88cf40eebc78000b5aeb66db/86d81195209767685cb1785a49f037/dc86d81195209767685cb1785a49f037.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4415,7 +5490,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4423,11 +5499,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9982,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4443,7 +5537,7 @@
         "logo",
         "launch_date",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4491,7 +5585,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4499,11 +5594,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": null,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4514,7 +5627,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4523,7 +5636,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/KMf8NaLZRCv778Piu0100m45VNodnld9q9HJ8khmlA5v4/high.mp4",
+          "value": "https://image.mux.com/KMf8NaLZRCv778Piu0100m45VNodnld9q9HJ8khmlA5v4/thumbnail.jpg?time=0",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4572,7 +5685,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4580,11 +5694,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 11001,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4595,7 +5727,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4604,7 +5736,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/cf79e039d7ac486fbda745af8b9a75c7/d77495818818b3c365187c210fc089/b8d77495818818b3c365187c210fc089.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/cf79e039d7ac486fbda745af8b9a75c7/d77495818818b3c365187c210fc089/b8d77495818818b3c365187c210fc089.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4642,7 +5774,7 @@
           "state": "unknown",
           "value": {
             "known_urls": 0,
-            "expected": 9668,
+            "expected": 9660,
             "coverage": "unknown"
           },
           "source": "avatars+collection",
@@ -4653,7 +5785,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4661,11 +5794,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9660,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4675,7 +5826,7 @@
       "tier": "A",
       "complete": false,
       "missing": [
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4684,7 +5835,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/4cb97b5f3c244500be1a8fb2064dc675/be6917c67bb8b2a1fd2ca521bac5af/dbbe6917c67bb8b2a1fd2ca521bac5af.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/4cb97b5f3c244500be1a8fb2064dc675/be6917c67bb8b2a1fd2ca521bac5af/dbbe6917c67bb8b2a1fd2ca521bac5af.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4735,7 +5886,11 @@
           "ok": true,
           "state": "present",
           "value": "ipfs",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -4743,11 +5898,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 371,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4760,7 +5935,7 @@
         "banner",
         "discord",
         "x",
-        "vrm_inventory",
+        "avatar_inventory",
         "file_access",
         "project_status"
       ],
@@ -4813,7 +5988,11 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -4840,11 +6019,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 1,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4861,7 +6060,7 @@
         "logo",
         "launch_date",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4907,7 +6106,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4915,11 +6115,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": null,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -4931,7 +6149,7 @@
       "missing": [
         "discord",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -4940,7 +6158,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/0a9932c8a7f9463a88cc7a947c11e1d9/ecea8ec98265345d41eda023131f58/3aecea8ec98265345d41eda023131f58.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/0a9932c8a7f9463a88cc7a947c11e1d9/ecea8ec98265345d41eda023131f58/3aecea8ec98265345d41eda023131f58.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -4987,7 +6205,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -4995,11 +6214,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 2129,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5010,7 +6247,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5019,7 +6256,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/4f05312c33654827ba2e45b7c6080e18/2c55288b13b742c88162c0d82a5648/ff2c55288b13b742c88162c0d82a5648.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/4f05312c33654827ba2e45b7c6080e18/2c55288b13b742c88162c0d82a5648/ff2c55288b13b742c88162c0d82a5648.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5068,7 +6305,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5076,11 +6314,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 5553,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5092,7 +6348,7 @@
       "missing": [
         "discord",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5101,7 +6357,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/29f0d2a6f0104d77a288d2b9997b5f24/c1cb43947be6a69f680e156e71c505/ccc1cb43947be6a69f680e156e71c505.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/29f0d2a6f0104d77a288d2b9997b5f24/c1cb43947be6a69f680e156e71c505/ccc1cb43947be6a69f680e156e71c505.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5148,7 +6404,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5156,11 +6413,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 47848,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5171,7 +6446,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5180,7 +6455,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/40467921292c404ca992d8277f2aa835/30d2e573f92f7c2dff6edf6553f923/3730d2e573f92f7c2dff6edf6553f923.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/40467921292c404ca992d8277f2aa835/30d2e573f92f7c2dff6edf6553f923/3730d2e573f92f7c2dff6edf6553f923.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5229,7 +6504,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5237,11 +6513,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9997,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5252,7 +6546,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5261,7 +6555,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/85bd83c84a5c4e808279ed6e326732be/3a7c262b43857b0c7220255da74da6/7b3a7c262b43857b0c7220255da74da6.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/85bd83c84a5c4e808279ed6e326732be/3a7c262b43857b0c7220255da74da6/7b3a7c262b43857b0c7220255da74da6.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5310,7 +6604,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5318,11 +6613,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9999,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5333,7 +6646,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5391,7 +6704,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5399,11 +6713,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9998,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5414,7 +6746,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5423,7 +6755,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/ffc4fd5861c94a439dc699d70ea4386d/57e38d7b4c978747d80e69ffaa8154/c057e38d7b4c978747d80e69ffaa8154.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/ffc4fd5861c94a439dc699d70ea4386d/57e38d7b4c978747d80e69ffaa8154/c057e38d7b4c978747d80e69ffaa8154.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5472,7 +6804,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5480,11 +6813,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9998,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5495,7 +6846,8 @@
       "complete": false,
       "missing": [
         "discord",
-        "vrm_inventory",
+        "storage",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5504,7 +6856,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/d58a32b0e9ff4a488da4def4ebfe3b52/558b267061267cdb073aa4f8060ec5/a5558b267061267cdb073aa4f8060ec5.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/d58a32b0e9ff4a488da4def4ebfe3b52/558b267061267cdb073aa4f8060ec5/a5558b267061267cdb073aa4f8060ec5.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5540,7 +6892,7 @@
           "state": "partial",
           "value": {
             "known_urls": 1,
-            "expected": 631,
+            "expected": 736,
             "coverage": "partial"
           },
           "source": "avatars+collection",
@@ -5550,10 +6902,9 @@
           }
         },
         "storage": {
-          "ok": true,
-          "state": "present",
-          "value": "https",
-          "source": "vrm_urls"
+          "ok": false,
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5561,11 +6912,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 736,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5575,7 +6944,7 @@
       "tier": "B",
       "complete": false,
       "missing": [
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5584,7 +6953,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/aa4a94e86d1a40a188124bed8b40031e/4d2c0fa9901c7aa91a47aa7184b820/7b4d2c0fa9901c7aa91a47aa7184b820.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/aa4a94e86d1a40a188124bed8b40031e/4d2c0fa9901c7aa91a47aa7184b820/7b4d2c0fa9901c7aa91a47aa7184b820.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5635,7 +7004,11 @@
           "ok": true,
           "state": "present",
           "value": "https",
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": false,
@@ -5643,11 +7016,31 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "partial",
+          "value": {
+            "known_assets": 1,
+            "expected": 3623,
+            "formats": {
+              "vrm": 1
+            },
+            "coverage": "partial"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5659,7 +7052,7 @@
       "missing": [
         "discord",
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5668,7 +7061,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/base/016f5615442a476a93deda8900f83992/f9a9b2dd238b0f9c0c28e67c7e53f6/80f9a9b2dd238b0f9c0c28e67c7e53f6.png?fit=inside",
+          "value": "https://i2c.seadn.io/base/016f5615442a476a93deda8900f83992/f9a9b2dd238b0f9c0c28e67c7e53f6/80f9a9b2dd238b0f9c0c28e67c7e53f6.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5704,7 +7097,7 @@
           "state": "unknown",
           "value": {
             "known_urls": 0,
-            "expected": 4442,
+            "expected": 4439,
             "coverage": "unknown"
           },
           "source": "avatars+collection",
@@ -5715,7 +7108,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5723,11 +7117,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 4439,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5738,7 +7150,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5747,13 +7159,13 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://stream.mux.com/K5an6j8ssaIMrepy502jaP3dqsp00TGZwrJexbVyZdWRM/high.mp4",
+          "value": "https://image.mux.com/K5an6j8ssaIMrepy502jaP3dqsp00TGZwrJexbVyZdWRM/thumbnail.jpg?time=0",
           "source": "collections.banner_image_url"
         },
         "short_description": {
           "ok": true,
           "state": "present",
-          "value": "Woodies are a 9,736 item digital collectible on the Ethereum blockchain. Each unique 2D character comes with a metaverse-ready, fully rigged 3D avatar usable in Decentraland, Nifty…",
+          "value": "Woodies are a 9,736 item digital collectible on the Ethereum blockchain. Each unique 2D character comes with a metaverse-ready, fully rigged 3D avatar usable in Decentraland.",
           "source": "derived:description"
         },
         "discord": {
@@ -5796,7 +7208,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5804,11 +7217,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 9735,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5819,13 +7250,14 @@
       "complete": false,
       "missing": [
         "discord",
+        "file_access",
         "project_status"
       ],
       "fields": {
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/polygon/b0de9c9b33394903a7b3d73c26ebc997/b9bade10a0ec9c899711180c3fa13b/6bb9bade10a0ec9c899711180c3fa13b.png?fit=inside",
+          "value": "https://i2c.seadn.io/polygon/b0de9c9b33394903a7b3d73c26ebc997/b9bade10a0ec9c899711180c3fa13b/6bb9bade10a0ec9c899711180c3fa13b.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5877,7 +7309,11 @@
             "https",
             "ipfs"
           ],
-          "source": "vrm_urls"
+          "source": "avatar_inventory.storage",
+          "evidence": [],
+          "detail": {
+            "scope": "avatar_files"
+          }
         },
         "ip_rights": {
           "ok": true,
@@ -5903,14 +7339,32 @@
           "source": "license_dimensions"
         },
         "file_access": {
-          "ok": true,
-          "state": "present",
-          "value": "public",
-          "source": "avatars.is_public"
+          "ok": false,
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 81,
+            "expected": 80,
+            "formats": {
+              "vrm": 81
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -5921,7 +7375,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -5930,7 +7384,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/arbitrum/63ea03be95c5477fa7907e6c2ef1ed41/94f04eb127e091a0587265b715099b/b994f04eb127e091a0587265b715099b.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/arbitrum/63ea03be95c5477fa7907e6c2ef1ed41/94f04eb127e091a0587265b715099b/b994f04eb127e091a0587265b715099b.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -5979,7 +7433,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -5987,11 +7442,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 4000,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -6002,7 +7475,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -6011,7 +7484,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/36f80ec8d8144753ad9133abe0cc1cd2/b66bb7bb4745ff78e8c50d7ceb64f8/d0b66bb7bb4745ff78e8c50d7ceb64f8.jpeg?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/bd8ba2afb0b831aca8a930c8090608be/565c54cf64837d54f7bbd99fe6fe6e/25565c54cf64837d54f7bbd99fe6fe6e.jpeg",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -6035,13 +7508,13 @@
         "logo": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/36f80ec8d8144753ad9133abe0cc1cd2/3d48026c518b2dc7542842f0b7deff/523d48026c518b2dc7542842f0b7deff.png",
+          "value": "https://i2c.seadn.io/ethereum/bd8ba2afb0b831aca8a930c8090608be/870012934a2436e965295431f9dfd5/58870012934a2436e965295431f9dfd5.png",
           "source": "collections.image_url|sample_nft_image"
         },
         "launch_date": {
           "ok": true,
           "state": "present",
-          "value": "2022-12-29",
+          "value": "2026-10-08",
           "source": "collections.release_date"
         },
         "vrm_inventory": {
@@ -6060,7 +7533,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -6068,11 +7542,29 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 10000,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
         }
       }
     },
@@ -6083,7 +7575,7 @@
       "complete": false,
       "missing": [
         "storage",
-        "vrm_inventory",
+        "avatar_inventory",
         "ip_rights",
         "file_access",
         "project_status"
@@ -6092,7 +7584,7 @@
         "banner": {
           "ok": true,
           "state": "present",
-          "value": "https://i2c.seadn.io/ethereum/413ab93b3ef84e05b4011ba6c30d73f3/248917c61af1f1644454ce72a178f9/6b248917c61af1f1644454ce72a178f9.png?fit=inside",
+          "value": "https://i2c.seadn.io/ethereum/413ab93b3ef84e05b4011ba6c30d73f3/248917c61af1f1644454ce72a178f9/6b248917c61af1f1644454ce72a178f9.png",
           "source": "collections.banner_image_url"
         },
         "short_description": {
@@ -6141,7 +7633,8 @@
         },
         "storage": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "source": "avatar_inventory.storage"
         },
         "ip_rights": {
           "ok": false,
@@ -6149,11 +7642,174 @@
         },
         "file_access": {
           "ok": false,
-          "state": "unknown"
+          "state": "unknown",
+          "value": null,
+          "source": "avatar_inventory.access",
+          "evidence": [],
+          "detail": {
+            "requires_ownership": null,
+            "access_url": null
+          }
         },
         "project_status": {
           "ok": false,
           "state": "unknown"
+        },
+        "avatar_inventory": {
+          "ok": false,
+          "state": "unknown",
+          "value": {
+            "known_assets": 0,
+            "expected": 1379,
+            "formats": {},
+            "coverage": "unknown"
+          },
+          "source": "avatar_inventory"
+        }
+      }
+    },
+    {
+      "id": "tubby-cats",
+      "name": "tubby cats by tubby  collective",
+      "tier": "B",
+      "complete": false,
+      "missing": [
+        "banner",
+        "short_description",
+        "discord",
+        "x"
+      ],
+      "fields": {
+        "banner": {
+          "ok": false,
+          "state": "missing"
+        },
+        "short_description": {
+          "ok": false,
+          "state": "missing"
+        },
+        "discord": {
+          "ok": false,
+          "state": "missing"
+        },
+        "x": {
+          "ok": false,
+          "state": "missing"
+        },
+        "logo": {
+          "ok": true,
+          "state": "present",
+          "value": "https://i2c.seadn.io/collection/tubby-cats-by-tubby-collective/image/cf57c93f4d9c117e97505d02a7cae4/b8cf57c93f4d9c117e97505d02a7cae4.png",
+          "source": "collections.image_url|sample_nft_image"
+        },
+        "launch_date": {
+          "ok": true,
+          "state": "present",
+          "value": "2022-02-21",
+          "source": "collections.release_date"
+        },
+        "vrm_inventory": {
+          "ok": true,
+          "state": "present",
+          "value": {
+            "known_urls": 9,
+            "expected": 9,
+            "coverage": "complete"
+          },
+          "source": "avatars+collection",
+          "detail": {
+            "avatar_rows": 9,
+            "avatar_rows_with_url": 9
+          }
+        },
+        "storage": {
+          "ok": true,
+          "state": "present",
+          "value": "https",
+          "source": "avatar_inventory.storage",
+          "evidence": [
+            {
+              "kind": "public_vrm_repository",
+              "source": "https://github.com/la53rshark/tubby-cats",
+              "observed_at": "2026-08-14",
+              "note": "Untruncated repository tree exposes token-numbered .vrm files together with source Blender and GLB assets."
+            }
+          ],
+          "detail": {
+            "scope": "public_community_vrm_conversions"
+          }
+        },
+        "ip_rights": {
+          "ok": true,
+          "state": "present",
+          "value": {
+            "license": "CC0",
+            "category": "green",
+            "allowed_user": "everyone",
+            "redistribution": "allow",
+            "dimensions": {
+              "collection_id": "tubby-cats",
+              "color": "green",
+              "confidence": "collection",
+              "use_scope": "everyone",
+              "commercial_scope": "personal_profit",
+              "credit": "unnecessary",
+              "redistribute_original": 1,
+              "modify": 1,
+              "redistribute_modified": 1,
+              "reason_codes": "[]"
+            }
+          },
+          "source": "license_dimensions"
+        },
+        "file_access": {
+          "ok": true,
+          "state": "present",
+          "value": "public",
+          "source": "avatar_inventory.access",
+          "evidence": [
+            {
+              "kind": "public_vrm_repository",
+              "source": "https://github.com/la53rshark/tubby-cats",
+              "observed_at": "2026-08-14"
+            }
+          ],
+          "detail": {
+            "requires_ownership": false,
+            "access_url": null
+          }
+        },
+        "project_status": {
+          "ok": true,
+          "state": "active",
+          "value": "active",
+          "source": "catalog_research",
+          "evidence": [
+            {
+              "kind": "official_project_site",
+              "source": "https://tubbycats.xyz/",
+              "observed_at": "2026-08-13"
+            },
+            {
+              "kind": "current_x_account",
+              "source": "https://x.com/tubbycatsnft",
+              "observed_at": "2026-08-13"
+            }
+          ],
+          "detail": "The official Tubby Cats site and named project social/community surfaces remain live in 2026. No project sunset announcement was found in the current official surfaces checked."
+        },
+        "avatar_inventory": {
+          "ok": true,
+          "state": "complete",
+          "value": {
+            "known_assets": 9,
+            "expected": 9,
+            "formats": {
+              "vrm": 9
+            },
+            "coverage": "complete"
+          },
+          "source": "avatar_inventory"
         }
       }
     }

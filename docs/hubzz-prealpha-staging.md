@@ -1,7 +1,7 @@
 # Hubzz pre-alpha staging bundle
 
-Generated at: `2026-11-30T05:26:58Z`
-Snapshot: `vrmcat-v1-1515452ec2d19cc1c6e1d094`
+Generated at: `2026-12-01T04:02:04Z`
+Snapshot: `vrmcat-v1-e0a649502d664a5f02da2bd3`
 
 ## Summary
 
@@ -11,7 +11,7 @@ Snapshot: `vrmcat-v1-1515452ec2d19cc1c6e1d094`
 - Preview-ready sets: **5**
 - Reachable source avatar candidates: **3446**
 - Individually binary-validated source avatars: **3446**
-- Deferred sets: **58**
+- Deferred sets: **59**
 
 ## Stageable sets
 
@@ -34,7 +34,7 @@ Snapshot: `vrmcat-v1-1515452ec2d19cc1c6e1d094`
 
 | Reason | Sets |
 |---|---:|
-| `no_binary_validated_vrm` | 53 |
+| `no_binary_validated_vrm` | 54 |
 | `owner_excluded` | 3 |
 | `unsupported_chain:ape_chain` | 3 |
 | `missing_contract` | 2 |

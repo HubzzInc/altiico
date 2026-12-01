@@ -1,17 +1,17 @@
 {
   "schema": "avatar-catalog-inventory-v1",
-  "generatedAt": "2026-08-16T05:42:50.154638+00:00",
-  "sourceVrmGeneratedAt": "2026-08-16T01:27:08.907601+00:00",
+  "generatedAt": "2026-12-01T04:02:04.283879+00:00",
+  "sourceVrmGeneratedAt": "2026-12-01T04:02:04.223157+00:00",
   "sourceOpenPageGeneratedAt": "2026-08-15T23:31:36.580714+00:00",
   "policy": "A collection may satisfy the usable-avatar requirement with one exhaustive supported representation lane: structurally valid VRM, rigged GLB, or evidence-backed rigged FBX. Legacy VRM not_shipped states do not terminally resolve the broader avatar inventory. Explicitly catalog-bound OpenPage VRM/GLB discoveries are merged as candidates only and cannot make an inventory exhaustive without separate coverage evidence.",
   "summary": {
-    "collections": 69,
-    "complete": 10,
+    "collections": 71,
+    "complete": 11,
     "partial": 10,
-    "unknown": 49,
+    "unknown": 50,
     "notShipped": 0,
     "unrecoverable": 0,
-    "enumeratedAssets": 3638,
+    "enumeratedAssets": 3653,
     "openpageCandidateCollections": 0,
     "openpageCandidateAssets": 0
   },
@@ -159,10 +159,10 @@
       "terminal": false,
       "coverage_source": "partial_supported_avatar_assets",
       "expected_models": 26617,
-      "enumerated_assets": 1,
-      "enumerated_urls": 1,
+      "enumerated_assets": 7,
+      "enumerated_urls": 7,
       "formats": {
-        "vrm": 1
+        "vrm": 7
       },
       "assets": [
         {
@@ -171,10 +171,58 @@
           "rigged": true,
           "rigging_evidence": [],
           "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_0.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_1.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_2.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_3.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_4.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "ipfs://QmYsSqHpgGGwm9XncVNbA7rf9zPRzbVPMgkGWqn6XZ2k8Q/Avastar_Exclusive_101.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
         }
       ],
       "urls": [
-        "https://ipfs.io/ipfs/QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_1.vrm"
+        "https://ipfs.io/ipfs/QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_1.vrm",
+        "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_0.vrm",
+        "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_1.vrm",
+        "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_2.vrm",
+        "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_3.vrm",
+        "ipfs://QmWXa41YRBdJpZUwwYiXakTAkza2efT8hzbS5t8imXyTpC/Avastar_Founder_4.vrm",
+        "ipfs://QmYsSqHpgGGwm9XncVNbA7rf9zPRzbVPMgkGWqn6XZ2k8Q/Avastar_Exclusive_101.vrm"
       ],
       "storage": {
         "types": [
@@ -6549,7 +6597,7 @@
           "note": "Official assets repository states the collection is 'an NFT collection of 420 VRMs on the Ethereum Network'."
         }
       ],
-      "legacy_vrm_state": "partial"
+      "legacy_vrm_state": "complete"
     },
     {
       "collection_id": "bourey-vs-bulley-bourverse",
@@ -51887,19 +51935,33 @@
     {
       "collection_id": "cryptoavatars",
       "name": "CryptoAvatars",
-      "state": "unknown",
+      "state": "partial",
       "complete": false,
       "terminal": false,
-      "coverage_source": null,
+      "coverage_source": "partial_supported_avatar_assets",
       "expected_models": 583,
-      "enumerated_assets": 0,
-      "enumerated_urls": 0,
-      "formats": {},
-      "assets": [],
-      "urls": [],
+      "enumerated_assets": 1,
+      "enumerated_urls": 1,
+      "formats": {
+        "vrm": 1
+      },
+      "assets": [
+        {
+          "url": "https://arweave.net/gfVzs1oH_aPaHVxpQK86HT_rqzyrFPOUKUrDJ30yprs",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        }
+      ],
+      "urls": [
+        "https://arweave.net/gfVzs1oH_aPaHVxpQK86HT_rqzyrFPOUKUrDJ30yprs"
+      ],
       "storage": {
-        "types": [],
-        "scope": "vrm_files",
+        "types": [
+          "arweave"
+        ],
+        "scope": "avatar_files",
         "evidence": []
       },
       "access": {
@@ -51909,7 +51971,7 @@
         "evidence": []
       },
       "inventory_evidence": [],
-      "legacy_vrm_state": "unknown"
+      "legacy_vrm_state": "partial"
     },
     {
       "collection_id": "cyberanimedoll-avatar",
@@ -51941,43 +52003,56 @@
     {
       "collection_id": "cyberbrokers",
       "name": "CyberBrokers",
-      "state": "partial",
+      "state": "unknown",
       "complete": false,
       "terminal": false,
-      "coverage_source": "partial_supported_avatar_assets",
+      "coverage_source": null,
       "expected_models": 10001,
-      "enumerated_assets": 1,
-      "enumerated_urls": 1,
-      "formats": {
-        "vrm": 1
-      },
-      "assets": [
-        {
-          "url": "https://m.cyberbrokers.com/eth/mech/1/files/mech_1k.0.vrm",
-          "format": "vrm",
-          "rigged": true,
-          "rigging_evidence": [],
-          "source_evidence": []
-        }
-      ],
-      "urls": [
-        "https://m.cyberbrokers.com/eth/mech/1/files/mech_1k.0.vrm"
-      ],
+      "enumerated_assets": 0,
+      "enumerated_urls": 0,
+      "formats": {},
+      "assets": [],
+      "urls": [],
       "storage": {
-        "types": [
-          "https"
-        ],
-        "scope": "avatar_files",
+        "types": [],
+        "scope": "vrm_files",
         "evidence": []
       },
       "access": {
-        "mode": null,
-        "requires_ownership": null,
+        "mode": "holder_gated",
+        "requires_ownership": true,
         "access_url": null,
         "evidence": []
       },
       "inventory_evidence": [],
-      "legacy_vrm_state": "partial"
+      "legacy_vrm_state": "unknown"
+    },
+    {
+      "collection_id": "cyberbrokers-genesis-mechs",
+      "name": "CyberBrokers Genesis Mechs",
+      "state": "unknown",
+      "complete": false,
+      "terminal": false,
+      "coverage_source": null,
+      "expected_models": null,
+      "enumerated_assets": 0,
+      "enumerated_urls": 0,
+      "formats": {},
+      "assets": [],
+      "urls": [],
+      "storage": {
+        "types": [],
+        "scope": "vrm_files",
+        "evidence": []
+      },
+      "access": {
+        "mode": "holder_gated",
+        "requires_ownership": true,
+        "access_url": null,
+        "evidence": []
+      },
+      "inventory_evidence": [],
+      "legacy_vrm_state": "unknown"
     },
     {
       "collection_id": "the-dask",
@@ -54395,7 +54470,7 @@
       "complete": false,
       "terminal": false,
       "coverage_source": null,
-      "expected_models": 1965,
+      "expected_models": 2054,
       "enumerated_assets": 0,
       "enumerated_urls": 0,
       "formats": {},
@@ -54530,7 +54605,7 @@
       "complete": false,
       "terminal": false,
       "coverage_source": null,
-      "expected_models": 9668,
+      "expected_models": 9660,
       "enumerated_assets": 0,
       "enumerated_urls": 0,
       "formats": {},
@@ -54855,7 +54930,7 @@
       "complete": false,
       "terminal": false,
       "coverage_source": null,
-      "expected_models": 631,
+      "expected_models": 736,
       "enumerated_assets": 0,
       "enumerated_urls": 0,
       "formats": {},
@@ -54923,7 +54998,7 @@
       "complete": false,
       "terminal": false,
       "coverage_source": null,
-      "expected_models": 4442,
+      "expected_models": 4439,
       "enumerated_assets": 0,
       "enumerated_urls": 0,
       "formats": {},
@@ -55732,6 +55807,136 @@
       },
       "inventory_evidence": [],
       "legacy_vrm_state": "unknown"
+    },
+    {
+      "collection_id": "tubby-cats",
+      "name": "tubby cats by tubby  collective",
+      "state": "complete",
+      "complete": true,
+      "terminal": false,
+      "coverage_source": "complete_vrm_inventory",
+      "expected_models": 9,
+      "enumerated_assets": 9,
+      "enumerated_urls": 9,
+      "formats": {
+        "vrm": 9
+      },
+      "assets": [
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/1044/1044_avatar.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/159/159.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/18362/18362.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/18595/18595_avatar.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/5357/5357_base_with_teeth_eyes_final.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/7696/7696_avatar.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/8624/8624_avatar.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/9105/9105_rigged.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        },
+        {
+          "url": "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/ratwell/ratwell_rigged_final.vrm",
+          "format": "vrm",
+          "rigged": true,
+          "rigging_evidence": [],
+          "source_evidence": []
+        }
+      ],
+      "urls": [
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/1044/1044_avatar.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/159/159.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/18362/18362.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/18595/18595_avatar.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/5357/5357_base_with_teeth_eyes_final.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/7696/7696_avatar.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/8624/8624_avatar.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/9105/9105_rigged.vrm",
+        "https://raw.githubusercontent.com/la53rshark/tubby-cats/main/ratwell/ratwell_rigged_final.vrm"
+      ],
+      "storage": {
+        "types": [
+          "https"
+        ],
+        "scope": "public_community_vrm_conversions",
+        "evidence": [
+          {
+            "kind": "public_vrm_repository",
+            "source": "https://github.com/la53rshark/tubby-cats",
+            "observed_at": "2026-08-14",
+            "note": "Untruncated repository tree exposes token-numbered .vrm files together with source Blender and GLB assets."
+          }
+        ]
+      },
+      "access": {
+        "mode": "public",
+        "requires_ownership": false,
+        "access_url": null,
+        "evidence": [
+          {
+            "kind": "public_vrm_repository",
+            "source": "https://github.com/la53rshark/tubby-cats",
+            "observed_at": "2026-08-14"
+          }
+        ]
+      },
+      "inventory_evidence": [
+        {
+          "kind": "public_vrm_repository_tree",
+          "source": "https://github.com/la53rshark/tubby-cats",
+          "observed_at": "2026-08-14",
+          "note": "Repository tree is not truncated and contains .vrm files in token-numbered directories 159, 1044, 5357, 7696, 8624, 9105, 18362 and 18595."
+        },
+        {
+          "kind": "contemporaneous_avatar_interop_notes",
+          "source": "https://hackmd.io/@arashichan/H1rG09Thq",
+          "note": "July 2022 avatar-interoperability notes identify the Tubby community repositories and describe Tubby assets as GLB and VRM."
+        }
+      ],
+      "legacy_vrm_state": "complete"
     }
   ]
 }
